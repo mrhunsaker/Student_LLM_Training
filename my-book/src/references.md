@@ -12,6 +12,12 @@
 
 **Bias:** An unfair pattern or assumption that can affect how a system treats or represents people or information.
 
+**Emotional dependence:** A pattern in which a person increasingly relies on an AI interaction for reassurance, comfort, or decisions, especially when it begins to replace human support or affect daily life.
+
+**Parasocial relationship:** A one-sided sense of connection to a person or character who does not know the individual in a mutual, human way. AI chatbots can simulate personalized responses that make this attachment feel reciprocal.
+
+**Sycophancy:** A tendency for an AI system to agree with or flatter a user instead of appropriately questioning an assumption or correcting an error.
+
 **Generative AI:** AI that creates content, such as text, images, audio, or code, in response to input.
 
 **Hallucination:** An AI-generated claim or detail that is false or unsupported but presented as if true.
