@@ -224,3 +224,14 @@ A student becomes panicked when an AI companion is unavailable and cannot settle
 4. What are two warning signs that a student should talk with a trusted adult?
 5. Who are two real people or services a student could contact for help?
 6. What should a student do if an AI gives advice that conflicts with a clinician's guidance?
+
+
+## 11. Trusted references and help
+
+This lesson is educational information, not medical advice. It is based on public guidance about AI, mental health, and crisis support. Students should discuss personal mental-health concerns with a trusted adult and qualified professional.
+
+- [American Psychological Association: Guide to Navigating AI-Generated Advice Thoughtfully and Safely](https://www.apa.org/topics/artificial-intelligence-machine-learning/guide-navigating-ai) — explains why AI is not a substitute for licensed care and identifies risks involving simulated empathy, over-reliance, and isolation.
+- [American Psychological Association: Health Advisory on AI Chatbots and Wellness Applications for Mental Health](https://www.apa.org/topics/artificial-intelligence-machine-learning/health-advisory-chatbots-wellness-apps) — discusses risks for adolescents and safeguards against unhealthy dependence.
+- [American Academy of Pediatrics: AI and Teens—Usage Trends and Mental Health Effects](https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/qa-portal/qa-portal-library/qa-portal-library-questions/ai-and-teens-usage-trends-and-mental-health-effects/) — summarizes concerns about general chatbots, youth, and mental-health support.
+- [988 Suicide & Crisis Lifeline: Get Help](https://988lifeline.org/get-help/) — official U.S. call, text, and chat support information.
+- [Utah 988: Call or Text 988](https://988.utah.gov/) — Utah-specific information about trained crisis workers and available support.
