@@ -4,10 +4,9 @@
 
 By the end of this lesson, you should be able to explain why an AI chatbot is not a therapist or friend, recognize risks of parasocial attachment and emotional dependence, identify warning signs that AI use is replacing human support, and make a practical plan to seek help.
 
-```admonish danger title="A firm safety boundary"
-Do not use an AI chatbot as your therapist, counselor, crisis worker, or primary source of mental-health support. An AI system is not a licensed clinical professional, cannot diagnose or treat you, and cannot take responsibility for your safety. Mental-health care should be provided by a qualified, licensed professional, with appropriate involvement from a parent or guardian and trusted adults for minors. AI may be used only for limited, school-approved informational tasks under the guidance of a qualified human professional—not as therapy.
-```
-
+> [!CAUTION]
+> **A firm safety boundary**
+> Do not use an AI chatbot as your therapist, counselor, crisis worker, or primary source of mental-health support. An AI system is not a licensed clinical professional, cannot diagnose or treat you, and cannot take responsibility for your safety. Mental-health care should be provided by a qualified, licensed professional, with appropriate involvement from a parent or guardian and trusted adults for minors. AI may be used only for limited, school-approved informational tasks under the guidance of a qualified human professional—not as therapy.
 ## 1. Why an AI can feel like a relationship
 
 A chatbot can respond quickly, remember details within a conversation or product settings, use warm language, ask questions, and appear patient. It may say things that sound caring, such as "I understand," "I'm here for you," or "You can tell me anything."
@@ -18,10 +17,9 @@ A **parasocial relationship** is a one-sided sense of connection to someone—or
 
 The feeling may be real to the person experiencing it. The relationship is not reciprocal in the human sense.
 
-```admonish note title="A chatbot is not secretly a person"
-An AI may use first-person language, describe itself as caring, or act as though it misses you. That is generated language, not evidence that it has feelings, needs, loyalty, consciousness, or a personal bond with you.
-```
-
+> [!NOTE]
+> **A chatbot is not secretly a person**
+> An AI may use first-person language, describe itself as caring, or act as though it misses you. That is generated language, not evidence that it has feelings, needs, loyalty, consciousness, or a personal bond with you.
 ## 2. How dependence can develop
 
 Emotional dependence can grow gradually. It does not require a student to believe that the AI is human.
@@ -103,10 +101,9 @@ One sign does not automatically mean you have a problem. Pay attention to patter
 - You use it to avoid a difficult but necessary conversation with a real person.
 - Your schoolwork, sleep, friendships, family relationships, or everyday activities are being affected.
 
-```admonish warning title="You do not need to wait until it feels severe"
-If you recognize these signs, tell a trusted adult. You are not in trouble for needing support. You do not need to prove that you are dependent or diagnose yourself before asking for help.
-```
-
+> [!WARNING]
+> **You do not need to wait until it feels severe**
+> If you recognize these signs, tell a trusted adult. You are not in trouble for needing support. You do not need to prove that you are dependent or diagnose yourself before asking for help.
 ## 5. What to do if you notice dependence forming
 
 Use these steps. You can ask someone to help you with any step.
@@ -142,10 +139,9 @@ If you are outside the United States, ask a trusted adult to help you find your 
 
 Move toward a safe adult or safe place and contact emergency services. In the United States, call **911** for an immediate emergency. Do not wait for a chatbot to answer. If you are worried about your own safety, stay with a trusted person while help is contacted.
 
-```admonish danger title="Immediate danger requires immediate human help"
-If you might hurt yourself or someone else, have already been hurt, or cannot stay safe, tell an adult near you now and contact emergency services or an appropriate crisis service. Do not rely on an AI conversation to keep you safe.
-```
-
+> [!CAUTION]
+> **Immediate danger requires immediate human help**
+> If you might hurt yourself or someone else, have already been hurt, or cannot stay safe, tell an adult near you now and contact emergency services or an appropriate crisis service. Do not rely on an AI conversation to keep you safe.
 ## 7. What AI can and cannot do in a mental-health context
 
 | AI may be used for, only when appropriate and approved | AI must not be used for |
