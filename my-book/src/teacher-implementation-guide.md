@@ -105,14 +105,18 @@ A student's response may be spoken, typed, dictated, written in braille, or deli
 
 ## 7. Handling suspected AI misuse fairly
 
+AI-writing detection is evolving. Some recent independent evaluations have reported strong performance for specific commercial detectors, including Pangram, under defined test conditions. Do not teach students that AI writing is automatically undetectable. At the same time, performance varies by tool, text length, writing type, and degree of human editing or mixed authorship. A detector result is a statistical flag, not proof of misconduct or authorship.
+
 When work raises a concern:
 - Do not publicly accuse or shame the student.
 - Do not rely solely on an AI detector, writing-style impression, or a student's use of assistive technology.
+- Treat a detector result as one possible reason to ask questions, never as a final determination.
 - Revisit the assignment directions and confirm that AI boundaries were explicit.
 - Ask the student to describe their process, sources, and decisions in a neutral conference.
 - Offer an accessible way to demonstrate the relevant learning.
-- Consider process artifacts and prior checkpoints in context; do not assume that a change in writing style proves misconduct.
-- Apply school policy consistently and document the evidence and steps taken.
+- Consider drafts, notes, revision history, source use, and prior checkpoints in context; do not assume that a change in writing style proves misconduct.
+- Consider false positives and false negatives, and document which tool/version and evidence informed any review.
+- Apply school policy consistently and provide the student an opportunity to respond before reaching a conclusion.
 
 If the concern involves deepfakes, impersonation, harassment, threats, or private information, follow the school's safeguarding, student-support, and reporting procedures. Avoid redistributing harmful synthetic media.
 
