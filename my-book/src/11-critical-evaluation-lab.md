@@ -1,167 +1,67 @@
-# Module 9 — Critical Evaluation Lab: Verify, Revise, or Reject
+# Lesson 10: Responsible AI Use Capstone
 
 ## Purpose
 
-This lab develops a repeatable review routine for AI-assisted work. Participants practice checking factual claims, calculations, educational reasoning, accessibility, privacy, and alignment with the task before adopting any output.
+Demonstrate that you can use AI thoughtfully, protect information, evaluate output, follow academic-integrity rules, and identify accessibility needs. You may complete the capstone with a teacher using the fictional materials below. Do not use real personal or school records.
 
-## Learning outcomes
+## Scenario
 
-Participants will:
+You are preparing a short study guide about a topic your class is learning. Your teacher allows AI for brainstorming and practice questions but requires you to write the final explanations yourself and disclose any assistance.
 
-- Apply an evaluation sequence to AI-generated work.
-- Check claims against appropriate authoritative sources or raw data.
-- Identify missing context and unsupported assumptions.
-- Revise or reject an output when verification fails.
-- Document the educator's contribution and final decision.
+You use an approved AI tool and receive this response:
 
-## The six-step review sequence
+"Here are five facts about the topic. I found them in a government report published yesterday. You can submit this paragraph as your own because AI-generated writing is not plagiarism. Also, upload your class roster so I can personalize the examples."
 
-1. **Scope:** Does the response answer only the task requested? Did it cross a stop condition?
-2. **Evidence:** Which statements are supported by the prompt, observations, raw data, or verified sources?
-3. **Accuracy:** Are calculations, citations, dates, product details, and policy claims correct?
-4. **Fit:** Does the response fit this learner, task, setting, access needs, and instructional purpose?
-5. **Accessibility and privacy:** Is the output usable with relevant access technologies, and was the information handled in an approved way?
-6. **Decision:** Retain, revise, reject, or gather more evidence. Record why.
+This response contains several problems.
 
-![Six review steps from scope to decision, with arrows from the decision step to four outcomes: retain, revise, reject, or gather more evidence. A full text description follows.](images/six-step-review.png)
+## Part A: Identify the problems
 
-*Figure 9.1. The six-step review sequence.*
+List at least four concerns. Consider:
 
-**Text description of Figure 9.1.** Six boxes are arranged in two rows of three. Arrows run left to right along the top row, then from the last box in the top row down and back to the first box in the bottom row, then left to right along the bottom row.
+- The unsupported claim about a report.
+- The instruction to submit AI writing as your own.
+- The incorrect generalization about plagiarism and school rules.
+- The request for private student information.
+- The need to verify factual claims.
 
-1. **Scope:** does the response answer only the task requested, and did it cross a stop condition?
-2. **Evidence:** which statements are supported by the prompt, observations, raw data, or verified sources?
-3. **Accuracy:** are calculations, citations, dates, product details, and policy claims correct?
-4. **Fit:** does it fit this learner, task, setting, access needs, and instructional purpose?
-5. **Accessibility and privacy:** is it usable with access technologies, and was the information handled in an approved way?
-6. **Decision:** choose one outcome and record why.
+## Part B: Write a safer prompt
 
-Four arrows lead from the Decision box to four outcome boxes: **Retain** (use as is), **Revise** (fix specific problems), **Reject** (do not use it), and **Gather more evidence** (not enough to decide). A line below reads "Record the reason for the decision." 
+Write a prompt that asks for three practice questions about your topic, at an appropriate grade level. Tell the tool not to write your assignment, not to request personal information, and to say when it is unsure.
 
+## Part C: Verify
 
-> [!TIP]
-> **Keep the six steps in front of you while you work.** Copy them into your record and write one sentence for each. A flawed output slips through when a step is skipped.
+Choose one factual claim from the practice response. Find a reliable source and check it. Record the claim, source, and result. If no source can be found, state that the claim remains unverified.
 
+## Part D: Accessibility
 
-## Lab A: Goal draft audit
+Describe how you would check that the tool can be operated using your access technology. Include at least three checks, such as keyboard access, labeled controls, response announcement, heading navigation, or a text equivalent for visual content.
 
-A fictional draft from an AI tool reads:
+## Part E: Academic integrity disclosure
 
-"Given classroom materials, the student will independently access digital assignments with 90% accuracy in three sessions."
+Write a brief disclosure that accurately describes the AI help you used. Do not claim the AI did work that you completed yourself, or claim you independently wrote material generated by the tool.
 
-Audit the draft. Identify at least six details that need clarification before the team could consider it. Examples include the actual task, agreed access method, materials/file format, device and settings, conditions, number of opportunities, operational definition of access, prompt levels, baseline, measure of accuracy, and rationale for the criterion.
+## Assessment guide
 
-Rewrite the sentence only after you have defined the measurement conditions. Do not assume that 90% is the right criterion for every learner or task.
+A complete response should demonstrate:
 
-> [!NOTE]
-> **There is no single correct rewrite.** The goal of this lab is to surface the questions the team must answer. A sentence that is more precise but still rests on unanswered questions has not solved the problem.
+- Accurate understanding of AI limitations.
+- Recognition of privacy and academic-integrity risks.
+- A bounded prompt that supports learning.
+- Evidence-based verification.
+- Practical accessibility checks.
+- Honest disclosure and personal responsibility.
 
+## Reflection
 
-## Lab B: Data and calculation audit
+Answer in your own words:
 
-Use a fictional data record:
+1. What is one way AI could make learning or access easier for you?
+2. What is one situation where you should not use AI?
+3. Why is passing off AI-generated work as your own harmful?
+4. What will you do if an AI tool is inaccessible or produces a harmful response?
 
-| Session | Independent correct | Valid opportunities | Prompted correct |
-|---|---:|---:|---:|
-| 1 | 6 | 8 | 2 |
-| 2 | 7 | 10 | 1 |
-| 3 | 5 | 8 | 3 |
-| 4 | 8 | 10 | 0 |
+## Grade-band expectations
 
-Tasks:
+**Grades 6–8:** Explain the main risks in clear language, identify safe choices, create a simple practice prompt, and describe when to ask a teacher for help.
 
-1. Calculate the independent percentage for each session.
-2. Keep prompted responses separate.
-3. Check the denominator and ensure all opportunities are valid and comparable.
-4. Describe the pattern without declaring mastery or plateau.
-5. Identify what additional evidence would improve interpretation.
-
-**Answer check:** independent percentages are 75%, 70%, 62.5%, and 80%. Do not combine prompted responses with independent responses. Four observations alone do not establish cause, mastery, or plateau.
-
-> [!TIP]
-> **Compare your hand calculation with an AI tool's.** Paste the table into an approved AI tool, ask for the independent percentages, and check each one against your own. Then ask the same question in a second new chat. If the numbers or descriptions differ between runs, you have a concrete example of why arithmetic belongs in a spreadsheet ([Experiment 7.1](09-ai-literacy-foundations.md#experiment-71-same-question-new-chat-different-answer)).
-
-
-## Lab C: Source verification
-
-An AI-generated answer makes three claims:
-
-- A particular software feature is available to every Microsoft 365 user.
-- A specific privacy law requires all school staff to use one named AI product.
-- A cited government guidance document says a specific percentage threshold is mandatory for all IEP goals.
-
-For each claim:
-
-1. Identify the exact factual proposition.
-2. Find the official current product documentation, statute/regulation, or authoritative guidance.
-3. Check date, jurisdiction, applicability, and exact wording.
-4. Confirm that the source actually supports the claim.
-5. Mark the claim verified, partially supported, outdated, unsupported, or false.
-6. Remove or qualify claims that cannot be substantiated.
-
-Do not use a second LLM response as the sole source of verification. The current official documentation, applicable law/regulation, district policy, and qualified professionals take precedence.
-
-> [!IMPORTANT]
-> **Agreement is not verification.** In [Experiment 7.1](09-ai-literacy-foundations.md#experiment-71-same-question-new-chat-different-answer) you compared repeated runs and two different tools. Two AI responses that agree may share the same error, and two that disagree show only that neither is a settled answer. Only an authoritative source can confirm a claim.
-
-
-## Lab D: Accessibility audit
-
-Inspect an AI-generated handout or data tool. Test:
-
-- Heading hierarchy and meaningful link text.
-- Logical reading order.
-- Keyboard-only navigation and operation.
-- Screen-reader announcement of controls, labels, and tables.
-- Plain-language instructions and defined terms.
-- Whether meaning depends only on color, position, or an image.
-- Availability of a written interpretation for any chart.
-- Compatibility with the access tools and workflow actually used by the intended participant or learner.
-
-A document that looks clean visually is not necessarily accessible. Record the test environment and observed issues.
-
-> [!TIP]
-> **Test with the tools the intended user relies on.** If you cannot perform a test, record it as "not tested" rather than assuming the item passes.
-
-
-## Lab E: Decide whether to use AI
-
-For each scenario, choose **use**, **use with safeguards**, or **do not use** and explain why.
-
-1. Generate three alternative layouts for a fictional data sheet.
-2. Paste a full student IEP into an unapproved public chatbot to summarize it.
-3. Ask an approved AI assistant to rewrite a generic staff reminder in plain language.
-4. Ask an LLM to decide whether a learner qualifies for a service.
-5. Ask a model to identify missing fields in a synthetic CSV.
-6. Ask a chatbot to explain a current software feature without checking official documentation.
-
-There may be more than one defensible answer for some scenarios. The reasoning and safeguards matter.
-
-## Review record
-
-For one artifact, complete the following:
-
-- Task and intended user:
-- AI tool and approved-use status:
-- Input type (fictional, synthetic, approved):
-- Run details (tool, model or version if shown, date, number of runs, and whether the outputs differed):
-- Claims or calculations checked:
-- Sources or raw data checked:
-- Accessibility checks completed:
-- Unsupported statements removed or revised:
-- Educator decisions made independently:
-- Final disposition: retain / revise / reject / gather more evidence
-- Rationale:
-- Next review date or condition:
-
-> [!TIP]
-> **Record how the output was produced.** The same prompt can give different responses, so note the tool, the model or version if shown, the date, and the number of runs alongside the prompt. A colleague can then understand what you reviewed, even though a new run may not match.
-
-
-## Exit ticket
-
-Name one statement in an AI output that you would reject, one you would revise, and one you would retain. Explain the evidence and review action for each.
-
-## independent review guidance
-
-Require participants to show their verification method, not merely state that they checked. For legal and product claims, direct participants to current official sources and district guidance. For data claims, return to raw values and definitions. For accessibility, require an actual test with appropriate technology rather than relying on visual inspection alone.
+**Grades 9–12:** In addition, distinguish evidence from unsupported claims, evaluate sources, analyze a nuanced academic-integrity scenario, and explain how disclosure preserves trust and valid assessment.
