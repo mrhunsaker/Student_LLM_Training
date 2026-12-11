@@ -14,8 +14,6 @@
 - [3. AI as a Learning and Accessibility Tool](03-data-collection.md)
 - [4. Asking Better Questions: Prompting](04-excel-monitoring.md)
 - [5. Check the Answer: Accuracy, Evidence, and Hallucinations](05-data-based-decisions.md)
-- [11. What AI Is Good At—and What It Is Bad At](13-ai-strengths-and-limits.md)
-- [12. AI, Emotional Dependence, and Mental Health](14-ai-relationships-and-mental-health.md)
 
 # Unit 3: Ethics, Safety, and Academic Integrity
 - [6. Privacy, Bias, Fairness, and Safety](06-copilot-email.md)
@@ -31,6 +29,10 @@
 # Unit 5: Demonstrate What You Know
 - [10. Responsible AI Use Capstone](11-critical-evaluation-lab.md)
 - [Knowledge Check and Reflection](12-independent-performance-capstone.md)
+
+# Unit 6: Advanced Judgment and Personal Safety
+- [11. What AI Is Good At—and What It Is Bad At](13-ai-strengths-and-limits.md)
+- [12. AI, Emotional Dependence, and Mental Health](14-ai-relationships-and-mental-health.md)
 
 # Teacher Resources
 - [Teacher Implementation Guide: AI Assistance, Accessibility, and Fair Assessment](teacher-implementation-guide.md)
