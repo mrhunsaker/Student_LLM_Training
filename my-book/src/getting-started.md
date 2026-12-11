@@ -1,5 +1,9 @@
 # Welcome: AI Literacy for Students
 
+```admonish important title="Start with the rules"
+Use only tools approved by your school and family. Do not create an account, upload a file, or enter personal information because an example in this book mentions a tool. You can complete the course using the fictional examples provided.
+```
+
 This course is for students in grades 6–12, including students who are blind or have low vision. It explains what artificial intelligence (AI) can do, how to use it as a learning and accessibility tool, and how to recognize when its use is unsafe, unfair, dishonest, or not helpful.
 
 You do not need to see pictures, diagrams, colors, or animations to complete this course. All essential instructions and information are provided in text. Activities can be completed with a keyboard and screen reader, magnification, braille display, or another access method.
