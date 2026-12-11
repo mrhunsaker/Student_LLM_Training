@@ -4,7 +4,7 @@
 Do not switch away from your preferred assistive technology or disclose private disability information to complete a lab. The purpose is to test the tool, not the student.
 ```
 
-## Purpose and boundaries
+## Purpose and boundaries\n\nFor AI image recognition, vision add-ons, and AI agents that interact with applications, see [AI as an Accessibility Tool](15-ai-as-an-accessibility-tool.md). That lesson explains the limits of AI descriptions, third-party add-on risks, persistent accessibility instructions, and accessible human handoffs.
 
 These labs help students test whether an AI website or app can be operated and understood with their own access technology. They are not a test of how fast a student navigates or whether every student uses the same commands.
 
