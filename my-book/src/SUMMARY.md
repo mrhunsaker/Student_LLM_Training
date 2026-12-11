@@ -4,6 +4,7 @@
 - [Welcome: AI Literacy for Students](getting-started.md)
 - [Course Overview and Learning Goals](summary.md)
 - [How to Use This Accessible Book](accessibility-and-release-checklist.md)
+- [When an AI Tool Is Not Accessible: Student Options](accessible-learning-alternatives.md)
 
 # Unit 1: Understand AI
 - [1. What Is Artificial Intelligence?](01-prompting.md)
@@ -31,6 +32,7 @@
 
 # Teacher Resources
 - [Teacher Implementation Guide: AI Assistance, Accessibility, and Fair Assessment](teacher-implementation-guide.md)
+- [Accessibility Testing Playbook](accessibility-testing-playbook.md)
 
 # Reference
 - [Student AI Use Agreement](responsible-use-and-implementation.md)
