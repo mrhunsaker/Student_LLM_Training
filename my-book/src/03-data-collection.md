@@ -1,125 +1,50 @@
-# Module 3: Building Aligned Data-Collection Tools
+# Lesson 3: AI as a Learning and Accessibility Tool
 
-## Learning targets
+## Learning goals
 
-- Define the target skill as observable steps or opportunities.
-- Create aligned data-collection tools for the professional delivering instruction or service and, where appropriate, a classroom partner or other observer.
-- Record prompts, conditions, and generalization so that scores are interpretable.
+Identify appropriate ways AI may support learning and access while recognizing that AI is not a replacement for instruction, assistive technology, or human support.
 
-Choose a bounded task from your selected case in the [unified Buendía-family case collection](multidisciplinary-case-studies.md). Adapt the fields to the skill or workflow being observed: academic performance, communication, behavior, access, participation, or a related-service outcome. Do not assume that the same prompt codes, opportunity definitions, or accuracy measure fit every discipline.
+## Possible benefits
 
-![A six-step flow from defining a skill to collecting data, with one model step in the middle and the others done by you. A full text description follows.](images/data-collection-pipeline.png)
+When a tool is approved, age-appropriate, and accessible, AI may help you:
 
-*Figure 3.1. From operational definition to collected data.*
+- Generate extra practice questions about a topic you are studying.
+- Explain a difficult idea using simpler language or a different example.
+- Brainstorm project topics without writing the final assignment.
+- Organize notes you created yourself.
+- Practice a language or rehearse questions for a presentation.
+- Describe the contents of an image, chart, or diagram when an image-description feature is available.
+- Draft a checklist for a task, then review it for accuracy.
+- Convert information into a format that better fits your learning needs.
 
-**Text description of Figure 3.1.** Six boxes are arranged in two rows of three. Arrows run left to right along the top row, then from the last box in the top row down and back to the first box in the bottom row, then left to right along the bottom row.
+For a blind or low-vision student, image description can sometimes provide a starting point for understanding a photo or graphic. It may miss labels, spatial relationships, small details, or important context. For schoolwork that depends on exact visual information, request an accessible original, a tactile graphic, a human-provided description, or another approved equivalent.
 
-1. **Define the skill** (you): write an operational definition that says what counts as a valid opportunity and a correct response.
-2. **Set the data dictionary** (you): agree on prompt levels and codes with the team, and define independent versus prompted.
-3. **Ask the model for a draft** (model): give it your definitions, and it drafts a tailored data-collection sheet.
-4. **Test the form** (you): a second scorer uses only the form, and you revise definitions where scorers disagree.
-5. **Check accessibility** (you): try the form with the keyboard, screen reader, or other tools that users actually rely on.
-6. **Collect and enter data** (spreadsheet): record the data, then enter it in the Module 4 spreadsheet.
+## AI does not replace access tools
 
-## Start with an operational definition
+A screen reader, braille display, magnifier, keyboard, OCR tool, or accessible document structure may provide more dependable access than a chatbot. AI-generated descriptions are not a substitute for properly accessible source materials.
 
-Before creating a worksheet, answer:
+AI must not be used to decide what you can learn, what accommodations you deserve, or whether you should receive instruction in a skill. Those decisions require you, your family, and qualified school staff.
 
-1. What exactly counts as one opportunity?
-2. What counts as correct?
-3. What counts as incorrect, no response, or not applicable?
-4. Which prompts are allowed, and how are they coded?
-5. What accommodations or access technology must be available?
-6. What conditions must be held constant?
-7. Which skills should be checked across settings or people?
+## Use AI as a coach, not a substitute
 
-Do not use a percentage if the denominator is unclear. For task analysis, score each step consistently. For frequency, record count and observation duration. For latency or fluency, record time using a defined start and stop.
+A productive request: "Quiz me on the water cycle one question at a time. Wait for my answer before giving feedback."
 
-> [!IMPORTANT]
-> **Define first, build second.** If two adults cannot answer these seven questions the same way, the data they collect will not be comparable. Write the answers down before you ask an AI tool to generate any form.
+A poor request: "Complete my science assignment so I can submit it."
 
+In the first example, AI supports practice. In the second, it replaces the work the assignment is meant to assess.
 
-## Shared data dictionary
+## Activity: Choose the helpful use
 
-| Field | Definition |
-|---|---|
-| Learner code | Neutral, non-identifying label |
-| Date/session | Date or session number; avoid unnecessary identifying details |
-| Observer | Staff role or initials per district practice |
-| Setting/activity | General setting description |
-| Opportunities | Number of valid chances to demonstrate the skill |
-| Independent correct | Correct responses with no prompt beyond the defined natural cue |
-| Prompted correct | Correct only after a coded prompt |
-| Incorrect/no response | Not completed correctly within the defined opportunity |
-| Prompt code | I = independent; V = verbal; G = gestural; M = model; P = physical; NA = not applicable |
-| Access conditions | Device, magnification, contrast, lighting, tactile materials, or other relevant supports |
-| Notes | Brief factual context; avoid subjective labels |
+For each situation, decide whether AI is helpful, inappropriate, or needs teacher approval:
 
-Adapt prompt codes to the student's plan and district terminology. Physical prompting may be inappropriate for some skills; never use a code set without team agreement.
+1. Ask for five extra fraction problems after completing the assigned practice.
+2. Ask AI to write an essay and submit it under your name.
+3. Ask an approved tool to describe a public-domain image for background understanding.
+4. Upload a classmate's private education document to get a summary.
+5. Ask AI to explain a vocabulary word in simpler language.
 
-> [!WARNING]
-> **Prompt codes must match the student's plan.** Do not adopt a code set because an AI tool suggested it. Confirm the codes with the team, and do not assume that every prompt level is appropriate for every skill.
+Explain your reasoning. Consider learning goals, privacy, accuracy, and accessibility.
 
+## Reflection
 
-## Direct-instruction or service data-collection sheet
-
-Use this during direct instruction, a related-service activity, or a planned probe appropriate to the selected case.
-
-| Date | Skill/task | Setting/material | Opportunities | Independent correct | Prompted correct | Incorrect/no response | Prompt code(s) | Access conditions | Factual notes |
-|---|---|---|---:|---:|---:|---:|---|---|---|
-| | | | | | | | | | |
-| | | | | | | | | | |
-| | | | | | | | | | |
-
-Provider notes should capture instructional or service conditions and the prompt hierarchy or response supports used. Separate teaching trials from assessment/probe trials if the goal measures independent generalization.
-
-## Classroom-partner or second-observer data-collection sheet
-
-Use this during naturally occurring routines or a second observation context. Keep the measurement definition aligned with the direct-instruction or service form.
-
-| Date | Routine/activity | Opportunities | Independent correct | Prompted correct | Incorrect/no response | Prompt code(s) | Access supports available? | Observer | Brief factual note |
-|---|---|---:|---:|---:|---:|---|---|---|---|
-| | | | | | | | | | |
-| | | | | | | | | | |
-| | | | | | | | | | |
-
-Classroom-partner data should not require staff to interrupt instruction or conduct an elaborate probe. Select a realistic number of opportunities and a simple recording method.
-
-## Quick scoring rules
-
-- Independent accuracy = independent correct ÷ valid opportunities × 100.
-- Total correct including prompted responses may be calculated separately, but must not be mislabeled independent accuracy.
-- If there are zero valid opportunities, record “no data”; do not calculate 0%.
-- If the conditions differ materially from the goal, flag the session rather than silently combining it.
-- Record the number of opportunities as well as the percentage. 10/11 and 1/1 are not equally stable estimates.
-- For skills with safety implications, follow the specific safety protocol; do not treat a percentage threshold as permission to reduce supervision.
-
-> [!CAUTION]
-> **Safety skills are different.** A percentage on a data sheet never replaces the safety protocol for a skill. Do not reduce supervision on the basis of a score.
-
-
-## Prompt to create a tailored worksheet
-
-> Create two one-page data collection forms for the following synthetic instructional, communication, behavioral, access, or related-service skill and operational definition: [insert]. One form is for the professional delivering the instruction or service; the other is for a classroom partner or second observer in a relevant routine. Adapt fields to the selected discipline and case. Both forms must measure the same observable behavior and use the same definition of opportunity, correct response, prompt levels, and access conditions. Include date, setting/activity, opportunities, independent correct, prompted correct, incorrect/no response, and factual notes. Do not invent student information. Use accessible, uncluttered formatting and plain labels. Output the two tables only.
-
-> [!TIP]
-> **Test the forms before you trust them.** Have a colleague score the same short scenario (a written vignette or a video) using only your form. If two scorers disagree, revise the definition of an opportunity or a prompt code. The AI-generated form is a draft; your written definition is the standard.
-
-
-## Accessibility considerations
-
-- Use descriptive column headings, not color alone.
-- Avoid merged cells in data-entry tables.
-- Freeze the header row in Excel.
-- Use high contrast and readable font size.
-- Ensure the form works with screen readers and keyboard navigation.
-- Provide a printable version with sufficient writing space.
-- Ask the student which format is usable; do not assume a single format based on a diagnostic label.
-
-> [!IMPORTANT]
-> **Test, don't assume.** Try the form with the keyboard and screen reader (or other access tools) that the intended users actually rely on. If you cannot test it, record it as "not tested" rather than assuming it works.
-
-
-## Quality check
-
-Can two different adults use the forms and score the same opportunity consistently? If not, clarify the operational definition before collecting more data.
+Name one task where AI might increase your independence. Name one task where a screen reader, teacher, trusted person, or accessible source would be a better solution.
