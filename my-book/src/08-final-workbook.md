@@ -1,26 +1,58 @@
-# Final Special Education Capstone Workbook
+# Lesson 7: Academic Integrity: Your Work, Your Responsibility
 
-Use the editable Word document **`final-special-education-capstone-workbook.docx`** for this course activity. This page is a download and use guide; the full participant material is maintained in the DOCX file rather than reproduced as Markdown here.
+## Learning goals
+Explain the difference between learning support and misrepresenting AI-generated work as your own. Practice honest disclosure.
 
-## Download
+## What is academic integrity?
+Academic integrity means being honest about your learning, sources, effort, and work. When you submit an assignment, your teacher needs to understand what you know and can do. Passing off AI-generated writing, answers, code, or other work as entirely your own misleads the teacher and can prevent you from learning the skill.
 
-[Download final-special-education-capstone-workbook.docx](https://github.com/mrhunsaker/Teacher_LLM_Training/raw/refs/heads/main/my-book/handouts/docx/final-special-education-capstone-workbook.docx)
+It is not automatically wrong to use AI. What matters is the assignment's rules, the kind of help used, and whether you represent that help honestly.
 
-The complete Plan → Refine → Build → Refine capstone workbook, including worksheets, prompts, decision gates, reflection, and self-scoring rubric.
+## A practical distinction
+Potentially acceptable when the teacher permits it:
+- Asking AI to explain a concept.
+- Generating extra practice questions.
+- Asking for feedback on a paragraph you wrote.
+- Brainstorming topics, then developing your own idea.
+- Using an approved accessibility feature to access content.
 
-Open the DOCX in Microsoft Word or a compatible editor. Save a working copy before entering responses or recording review results.
+Potentially dishonest or prohibited:
+- Asking AI to write the assignment and submitting it as your own.
+- Copying an AI answer without permission or disclosure.
+- Asking AI to solve a test when independent work is required.
+- Inventing sources or claiming you read material you did not read.
+- Hiding AI assistance when disclosure is required.
+- Using AI to imitate another student's work.
 
-> [!TIP]
-> **Add your Experiment 7.1 record to your evidence portfolio.** The workbook organizes the Unit 1 and Unit 2 artifacts. Keep your same-prompt comparison table and reflection from [Module 7](09-ai-literacy-foundations.md#experiment-71-same-question-new-chat-different-answer) with them.
+Your teacher's instructions determine what is allowed. If unclear, ask before using AI.
 
+## Accessibility is not cheating
+Using a screen reader, braille display, magnification, OCR, dictation, or an approved tool to access assignment content is not the same as asking AI to complete the intellectual work being assessed. Accessibility tools provide access; they do not automatically replace your thinking.
 
-## Participant use
+If an assignment is inaccessible, request an accessible version or equivalent way to demonstrate the same learning goal. You should not have to choose between access and academic honesty.
 
-- Select one role-relevant fictional case and use the workbook progressively across the Plan → Refine → Build → Refine cycle.
-- Complete professional planning sections before asking an LLM for assistance; work one bounded task at a time.
-- Treat model output as a draft. Record corrections, rejected suggestions, evidence, student feedback, and professional decisions.
-- Keep assessment, eligibility, IEP, service, placement, and safety decisions with qualified professionals and authorized teams.
+## Disclose assistance
+Follow the exact format your teacher requests. Example:
 
-## Source and privacy
+"I used an AI tool to generate three practice questions and explain two vocabulary words. I wrote the submitted response myself and checked the definitions using our class textbook."
 
-The DOCX is generated from a Markdown source maintained in the repository for course-authoring and regeneration. Participants should use the DOCX rather than the source Markdown. Use fictional or district-approved information only, and do not enter identifiable student or staff information into an unapproved system.
+Do not claim you wrote or verified something if you did not.
+
+## Activity: Is this honest?
+Decide whether each situation is honest, dishonest, or depends on assignment rules:
+1. You ask AI to quiz you before a science test.
+2. You submit an AI-written essay under your name.
+3. You use a screen reader to read the assigned article.
+4. You ask AI to suggest improvements to your paragraph, and your teacher allows feedback tools.
+5. You use AI to answer a closed-book test without permission.
+6. You disclose AI brainstorming, then write the project yourself.
+
+## The authorship test
+Before submitting work, ask:
+- Can I explain the ideas in my own words?
+- Did I follow the assignment's AI rules?
+- Did I verify facts and sources?
+- Have I identified which parts are mine and which were assisted?
+- Have I disclosed assistance when required?
+
+If you cannot explain the work, it may not demonstrate your learning.

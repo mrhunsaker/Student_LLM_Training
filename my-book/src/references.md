@@ -1,29 +1,30 @@
-# References and Further Learning
+# Glossary and Further Learning
 
-These resources are starting points. Verify current versions and district/state requirements before applying them to practice.
+## Glossary
 
-## Expanded Core Curriculum and visual impairment
+**Accessibility:** Designing information, tools, and environments so people with different abilities can use them.
 
-- [Perkins School for the Blind: Expanded Core Curriculum](https://www.perkins.org/resource/expanded-core-curriculum/) — overview and resources related to the ECC.
-- [American Foundation for the Blind](https://www.afb.org/) — resources for educators, families, and professionals supporting people who are blind or have low vision.
+**Academic integrity:** Being honest about your learning, sources, authorship, and assistance.
 
-## IEP requirements
+**Artificial intelligence (AI):** Computer systems designed to perform tasks associated with language, pattern recognition, prediction, or content generation.
 
-- [IDEA regulation: 34 CFR § 300.320 — Definition of individualized education program](https://sites.ed.gov/idea/regs/b/d/300.320) — includes present levels, measurable annual goals, progress measurement, and progress reporting requirements.
-- [IDEA regulations, Part B](https://sites.ed.gov/idea/regs/b) — federal regulatory text. Consult state and district guidance for implementation.
+**Assistive technology:** Tools such as screen readers, braille displays, magnifiers, OCR, and speech input that support access and participation.
 
-## Microsoft Copilot and Outlook
+**Bias:** An unfair pattern or assumption that can affect how a system treats or represents people or information.
 
-- [Enterprise data protection in Microsoft Copilot and Microsoft Copilot Chat](https://learn.microsoft.com/en-us/microsoft-365/copilot/enterprise-data-protection) — explains enterprise data protection commitments for eligible work/school experiences.
-- [Copilot Chat in Microsoft 365 apps](https://support.microsoft.com/en-us/microsoft-365-copilot/how-copilot-chat-works-in-microsoft-365-apps) — describes differences in capabilities based on license and app.
-- [Prioritize my inbox](https://support.microsoft.com/en-us/outlook/copilot-outlook/prioritize-my-inbox) — availability, setup, and limitations of Outlook's built-in prioritization feature.
-- [Summarize an email thread with Copilot in Outlook](https://support.microsoft.com/en-us/outlook/copilot-pages/summarize-an-email-thread-with-copilot-in-outlook) — steps for summarizing a thread.
+**Generative AI:** AI that creates content, such as text, images, audio, or code, in response to input.
 
-## Privacy and implementation
+**Hallucination:** An AI-generated claim or detail that is false or unsupported but presented as if true.
 
-- [U.S. Department of Education: FERPA](https://studentprivacy.ed.gov/ferpa) — federal student privacy information.
-- Consult district policy, approved software lists, data governance procedures, and your district privacy/technology office before using AI with education records.
+**Large language model (LLM):** A model trained on large amounts of language data to generate and process text.
 
-## Citation note
+**Prompt:** The instruction or question given to an AI system.
 
-The course describes instructional workflows and is not legal advice, a substitute for specialized training, or an endorsement of a particular AI vendor. Product capabilities and licensing change; Microsoft support documentation should be checked periodically.
+**Screen reader:** Software that presents information from a computer or mobile device through speech or braille.
+
+**Verification:** Checking whether a claim is accurate using reliable evidence or sources.
+
+## Further learning
+Ask your teacher or librarian to help identify current, age-appropriate resources about AI literacy, online privacy, digital citizenship, accessibility, and academic integrity. Check the date, author, purpose, and evidence behind any resource you find.
+
+Tool features, age limits, privacy settings, and school policies change. Confirm current requirements with the provider, your school, and a trusted adult before using a service.

@@ -1,0 +1,32 @@
+# Contents
+
+# Start Here
+- [Welcome: AI Literacy for Students](getting-started.md)
+- [Course Overview and Learning Goals](summary.md)
+- [How to Use This Accessible Book](accessibility-and-release-checklist.md)
+
+# Unit 1: Understand AI
+- [1. What Is Artificial Intelligence?](01-prompting.md)
+- [2. How Generative AI Works and Where It Fails](02-iep-goals.md)
+
+# Unit 2: Use AI to Learn and Create
+- [3. AI as a Learning and Accessibility Tool](03-data-collection.md)
+- [4. Asking Better Questions: Prompting](04-excel-monitoring.md)
+- [5. Check the Answer: Accuracy, Evidence, and Hallucinations](05-data-based-decisions.md)
+
+# Unit 3: Ethics, Safety, and Academic Integrity
+- [6. Privacy, Bias, Fairness, and Safety](06-copilot-email.md)
+- [7. Academic Integrity: Your Work, Your Responsibility](08-final-workbook.md)
+
+# Unit 4: Accessible AI in Practice
+- [8. Working with Images, Documents, and Digital Content](09-ai-literacy-foundations.md)
+- [9. Screen Readers, Keyboard Access, and Independent Use](10-misconceptions-and-failure-analysis.md)
+
+# Unit 5: Demonstrate What You Know
+- [10. Responsible AI Use Capstone](11-critical-evaluation-lab.md)
+- [Knowledge Check and Reflection](12-independent-performance-capstone.md)
+
+# Reference
+- [Student AI Use Agreement](responsible-use-and-implementation.md)
+- [Practice Activities](practice-labs.md)
+- [Glossary](references.md)

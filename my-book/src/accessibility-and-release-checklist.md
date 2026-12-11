@@ -1,22 +1,34 @@
-# Accessibility and Release QA Checklist
+# How to Use This Accessible Book
 
-Use the editable Word document **`accessibility-and-release-qa-checklist.docx`** for this course activity. This page is a download and use guide; the full participant material is maintained in the DOCX file rather than reproduced as Markdown here.
+This book is designed to provide essential information in text and to support keyboard and screen-reader navigation. No activity requires a student to interpret an image without an equivalent text route.
 
-## Download
+## Reading and navigation
+- Use the table of contents to move between lessons.
+- Each lesson begins with a descriptive level-one heading.
+- Subheadings follow a logical hierarchy.
+- Links use descriptive text rather than "click here."
+- Lists use real Markdown list structure.
+- Tables are avoided when a list or sequence is clearer.
+- Important information is not communicated by color, position, or image alone.
 
-[Download accessibility-and-release-qa-checklist.docx](https://github.com/mrhunsaker/Teacher_LLM_Training/raw/refs/heads/main/my-book/handouts/docx/accessibility-and-release-qa-checklist.docx)
+## Student access options
+Students may use a screen reader, refreshable braille display, keyboard, magnification, speech input, OCR, or another approved access method. Commands vary by device and software. Teachers should allow students to use their established access workflows.
 
-The release-quality checklist for build and link checks, navigation, screen-reader review, discipline-specific access, and release sign-off.
+## Authoring and review requirements
+Before publishing a change, check:
+1. The mdBook builds without broken links.
+2. The table of contents includes every student-facing lesson in the intended order.
+3. Headings are descriptive and sequential.
+4. Links identify their destination.
+5. Instructions can be completed without a mouse.
+6. Dynamic content, if any, is announced and keyboard-operable.
+7. Informative images have meaningful text alternatives; decorative images are omitted from the reading flow.
+8. Complex charts and diagrams have text equivalents or accessible data.
+9. Tables have clear headers and are simple enough to navigate.
+10. A reviewer tests the rendered book with a screen reader and keyboard, not only the Markdown source.
 
-Open the DOCX in Microsoft Word or a compatible editor. Save a working copy before entering responses or recording review results.
+## Important limitation
+Well-structured Markdown does not by itself prove that every browser, theme, plugin, or AI service is accessible. Test the rendered site with the access technologies used by students. Record the browser, operating system, screen reader, and barriers found. Do not claim conformance or certification without a formal evaluation.
 
-## Participant use
-
-- Use the checklist on the rendered mdBook before a release. A successful build alone does not establish accessibility.
-- Record the actual browser, operating system, screen reader/access technology, and test outcomes.
-- Mark an item complete only after someone has performed the check. Record issues, corrections, limitations, and the release decision.
-- Do not claim accessibility conformance or certification from this practical checklist alone.
-
-## Source and privacy
-
-The DOCX is generated from a Markdown source maintained in the repository for course-authoring and regeneration. Participants should use the DOCX rather than the source Markdown. Use fictional or district-approved information only, and do not enter identifiable student or staff information into an unapproved system.
+## Reporting a barrier
+Tell a teacher or maintainer what you tried, what you expected, what happened instead, and which access technology you used. Request an equivalent way to access the same learning information.
