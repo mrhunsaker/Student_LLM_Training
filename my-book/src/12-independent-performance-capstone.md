@@ -1,13 +1,12 @@
 # Knowledge Check and Reflection
 
-Use this review after completing the ten lessons. Answer without copying text directly from the book. Your teacher may use these questions for discussion, a written response, or an oral response.
+Answer in your own words. Your teacher may use these questions for discussion, writing, or an oral response.
 
 ## Knowledge check
-
 1. What is generative AI?
 2. Why can an AI answer sound convincing and still be wrong?
 3. Name two ways AI may support a student who is blind or has low vision.
-4. Why should you avoid entering personal information into an unapproved AI tool?
+4. Why should you avoid entering personal information into an unapproved tool?
 5. What is a hallucination?
 6. What should you do before citing a source suggested by AI?
 7. Explain the difference between using AI to practice and using AI to complete an assignment for you.
@@ -16,22 +15,18 @@ Use this review after completing the ten lessons. Answer without copying text di
 10. What should you do if an AI tool produces harmful content or asks for private information?
 
 ## Suggested answer points
-
-1. A system that generates new content based on a prompt and learned patterns.
+1. A system that generates content based on a prompt and learned patterns.
 2. Fluent language is not proof or verification.
-3. Examples include initial image description, practice questions, vocabulary explanations, and organizing notes. Verify important details and use accessible source materials.
-4. The tool may store or process the information; school and family rules apply.
-5. An invented or unsupported output presented as if it were true.
-6. Open the source and confirm that it exists and supports the claim.
-7. Practice supports learning; completing and submitting the assignment can misrepresent authorship and violate instructions.
+3. Examples include initial image description, practice questions, vocabulary explanations, and organizing notes. Verify important details.
+4. The tool may store or process information; school and family rules apply.
+5. An invented or unsupported output presented as if true.
+6. Open the source and confirm it exists and supports the claim.
+7. Practice supports learning; completing and submitting work can misrepresent authorship and violate instructions.
 8. Access technology makes content and controls usable; it does not necessarily generate the intellectual work being assessed.
-9. Keyboard operation, meaningful control labels, logical focus, screen-reader announcements, heading structure, and text alternatives are examples.
+9. Keyboard operation, meaningful control labels, logical focus, screen-reader announcements, heading structure, and text alternatives.
 10. Stop, do not share the content, and report it to a trusted adult or follow school procedures.
 
 ## Personal reflection
-
-Complete these statements:
-
 - One AI use that could help me learn is...
 - One AI use that could make learning less honest is...
 - Before trusting an AI answer, I will...
@@ -40,5 +35,4 @@ Complete these statements:
 - I will disclose AI assistance by...
 
 ## Student commitment
-
 I will follow my teacher's instructions, protect my information and other people's information, check important AI-generated claims, use accessible tools responsibly, and be honest about the work I submit.
