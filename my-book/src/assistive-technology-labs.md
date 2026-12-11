@@ -1,5 +1,9 @@
 # Assistive Technology Labs: JAWS, NVDA, VoiceOver, and Braille
 
+```admonish important title="Use your own access method"
+Do not switch away from your preferred assistive technology or disclose private disability information to complete a lab. The purpose is to test the tool, not the student.
+```
+
 ## Purpose and boundaries
 
 These labs help students test whether an AI website or app can be operated and understood with their own access technology. They are not a test of how fast a student navigates or whether every student uses the same commands.
