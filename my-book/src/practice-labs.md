@@ -1,9 +1,8 @@
 # Practice Activities
 
-```admonish warning title="Practice safely"
-Use only school-approved tools and fictional information. Do not upload a real person's image, voice, messages, school records, or other identifying information for an activity.
-```
-
+> [!WARNING]
+> **Practice safely**
+> Use only school-approved tools and fictional information. Do not upload a real person's image, voice, messages, school records, or other identifying information for an activity.
 These activities use fictional information. Do not replace fictional details with real student records or personal information.
 
 ## Activity 1: Prompt coach

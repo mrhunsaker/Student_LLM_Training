@@ -1,9 +1,8 @@
 # Lesson 9: Screen Readers, Keyboard Access, and Independent Use
 
-```admonish important title="An inaccessible tool is not your failure"
-If you cannot operate a feature independently, stop and report the barrier. Request an equivalent accessible route to the same learning objective; do not surrender your privacy or independence to troubleshoot it.
-```
-
+> [!IMPORTANT]
+> **An inaccessible tool is not your failure**
+> If you cannot operate a feature independently, stop and report the barrier. Request an equivalent accessible route to the same learning objective; do not surrender your privacy or independence to troubleshoot it.
 ## Learning goals
 Identify the parts of an accessible AI workflow, test basic keyboard navigation, and report barriers clearly.
 

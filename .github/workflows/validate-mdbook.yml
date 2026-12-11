@@ -23,10 +23,6 @@ jobs:
         with:
           mdbook-version: latest
 
-      - name: Install mdBook admonitions
-        run: |
-          cargo install mdbook-admonish --vers "1.5.0" --locked
-          mdbook-admonish install my-book
 
       - name: Build book
         working-directory: my-book

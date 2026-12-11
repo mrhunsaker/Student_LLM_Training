@@ -1,9 +1,8 @@
 # Lesson 10: Responsible AI Use Capstone
 
-```admonish warning title="Use fictional information only"
-Do not use real student records, class rosters, private images, or personal details in this capstone. Your teacher should provide approved examples and tools.
-```
-
+> [!WARNING]
+> **Use fictional information only**
+> Do not use real student records, class rosters, private images, or personal details in this capstone. Your teacher should provide approved examples and tools.
 ## Purpose
 Demonstrate that you can use AI thoughtfully, protect information, evaluate output, follow academic-integrity rules, and identify accessibility needs. Complete this with a teacher using fictional materials. Do not use real personal or school records.
 

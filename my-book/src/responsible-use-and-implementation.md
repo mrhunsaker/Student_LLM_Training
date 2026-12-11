@@ -1,9 +1,8 @@
 # Student AI Use Agreement
 
-```admonish important title="This agreement is a minimum, not permission to ignore school rules"
-Follow your teacher, school, and family requirements. If a rule is unclear, ask before using AI. Do not share private information or misrepresent AI-generated work.
-```
-
+> [!IMPORTANT]
+> **This agreement is a minimum, not permission to ignore school rules**
+> Follow your teacher, school, and family requirements. If a rule is unclear, ask before using AI. Do not share private information or misrepresent AI-generated work.
 Use this agreement with your teacher and follow your school's rules. It is a learning aid, not a replacement for school policy or family guidance.
 
 ## I will

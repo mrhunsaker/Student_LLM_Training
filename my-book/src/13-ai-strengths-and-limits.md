@@ -4,10 +4,9 @@
 
 By the end of this lesson, you should be able to match a task to an appropriate level of AI help, explain when AI improves learning, and recognize when it replaces the work you are supposed to learn.
 
-```admonish important title="The short version"
-AI is often useful for building, brainstorming, prototyping, explaining code, and creating practice materials from sources you provide. It is a poor substitute for doing assigned homework, demonstrating what you know, making important decisions, or building real human relationships. Your teacher's assignment rules always come first.
-```
-
+> [!IMPORTANT]
+> **The short version**
+> AI is often useful for building, brainstorming, prototyping, explaining code, and creating practice materials from sources you provide. It is a poor substitute for doing assigned homework, demonstrating what you know, making important decisions, or building real human relationships. Your teacher's assignment rules always come first.
 ## A task-fit guide
 
 | Student task | Typical fit | What to do |
@@ -39,10 +38,9 @@ AI can be a useful design partner when the goal is to make something and learn t
 
 The important work remains yours: selecting the idea, understanding the design, making choices, testing the result, documenting what happened, and explaining what you learned.
 
-```admonish warning title="Do not follow build instructions blindly"
-AI can suggest unsafe, impossible, incompatible, or expensive designs. Do not wire electrical equipment, use tools, mix chemicals, build devices, or follow physical safety instructions based only on chatbot advice. Have a teacher or qualified adult review safety-sensitive plans.
-```
-
+> [!WARNING]
+> **Do not follow build instructions blindly**
+> AI can suggest unsafe, impossible, incompatible, or expensive designs. Do not wire electrical equipment, use tools, mix chemicals, build devices, or follow physical safety instructions based only on chatbot advice. Have a teacher or qualified adult review safety-sensitive plans.
 ## Useful with limits: learning to code
 
 AI can help you learn programming when you use it as a tutor rather than a code vending machine.
@@ -67,10 +65,9 @@ A good learning sequence is:
 
 If you cannot explain what a line of code does, you are not ready to claim that you understand it. Generated code may contain security problems, bugs, inaccessible design, outdated instructions, or dependencies you do not understand.
 
-```admonish warning title="Do not submit code you cannot explain"
-If an assignment assesses your programming ability, copying generated code can hide what you have and have not learned. Follow the teacher's rules and disclose AI help. Ask for explanations and hints instead of a complete solution.
-```
-
+> [!WARNING]
+> **Do not submit code you cannot explain**
+> If an assignment assesses your programming ability, copying generated code can hide what you have and have not learned. Follow the teacher's rules and disclose AI help. Ask for explanations and hints instead of a complete solution.
 ## Strong study use: source-grounded notebooks and review tests
 
 Tools such as NotebookLM and notebook-style features in Gemini can help turn teacher-approved readings, class notes, and other sources into study materials. Depending on the tool and school settings, you may be able to ask questions about uploaded sources, generate review questions, create summaries, or build a study guide.
@@ -125,10 +122,9 @@ Use AI in ways that keep you doing the learning:
 
 A useful question is: **"If I submit this, what skill will I have practiced and what will I actually know how to do afterward?"**
 
-```admonish important title="Optimize for learning, not just a finished-looking answer"
-The goal is not to avoid every tool that saves time. The goal is to use tools without skipping the thinking and practice the assignment is meant to develop. A quick AI-generated product is not a good trade if it costs you the learning.
-```
-
+> [!IMPORTANT]
+> **Optimize for learning, not just a finished-looking answer**
+> The goal is not to avoid every tool that saves time. The goal is to use tools without skipping the thinking and practice the assignment is meant to develop. A quick AI-generated product is not a good trade if it costs you the learning.
 ## Poor use: having AI complete homework
 
 Homework is usually assigned so you can practice, remember, apply, or demonstrate a skill. If AI does the work and you submit the output as your own, the teacher cannot tell what you understand. You also lose the practice that helps you learn.
@@ -144,10 +140,9 @@ Examples of inappropriate substitution include:
 
 This is not only a rule violation. It is an ethical problem because it misrepresents authorship and learning. It can also create a false picture of your skills, making it harder for teachers to know what instruction or support you need.
 
-```admonish danger title="Do not outsource the learning you are being assessed on"
-Unless your teacher explicitly authorizes AI-generated answers for that task, do not use AI to complete homework, tests, quizzes, or independent assessments and submit the result as your own. If you are stuck, ask for an explanation, a hint, extra practice, or help from your teacher.
-```
-
+> [!CAUTION]
+> **Do not outsource the learning you are being assessed on**
+> Unless your teacher explicitly authorizes AI-generated answers for that task, do not use AI to complete homework, tests, quizzes, or independent assessments and submit the result as your own. If you are stuck, ask for an explanation, a hint, extra practice, or help from your teacher.
 ## A simple decision test
 
 Before using AI, ask:

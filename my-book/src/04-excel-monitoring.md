@@ -1,9 +1,8 @@
 # Lesson 4: Asking Better Questions: Prompting
 
-```admonish warning title="Keep private information out of prompts"
-Do not enter names, addresses, passwords, student records, accommodation plans, medical details, private messages, or identifying information about another person. Use fictional examples.
-```
-
+> [!WARNING]
+> **Keep private information out of prompts**
+> Do not enter names, addresses, passwords, student records, accommodation plans, medical details, private messages, or identifying information about another person. Use fictional examples.
 ## Learning goals
 Write a clear prompt, revise it when the response misses the point, and avoid including sensitive information.
 
