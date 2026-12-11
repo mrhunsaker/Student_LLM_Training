@@ -1,5 +1,9 @@
 # Scenario Lab: Misuse, Deception, and Academic Integrity
 
+```admonish danger title="Discuss scenarios; do not recreate harmful acts"
+Do not make deepfakes, impersonate real people, fabricate evidence, or circulate humiliating content. Analyze fictional or teacher-prepared examples only, and report real threats or harassment to a trusted adult.
+```
+
 These fictional scenarios are designed for discussion, role-play, or written analysis. Do not create or circulate real impersonations, nonconsensual synthetic media, fake evidence, or fabricated citations as part of an exercise. Use text descriptions and clearly labeled fictional examples.
 
 For each scenario, identify: (1) what happened, (2) who could be harmed, (3) what evidence is missing, (4) the relevant class or school rule, (5) a safer next step, and (6) how to disclose or report the issue.

@@ -1,5 +1,9 @@
 # Lesson 6: Privacy, Bias, Fairness, and Safety
 
+```admonish danger title="Stop if a tool asks for sensitive information"
+Do not upload private records or share passwords, security codes, or sensitive details. If you accidentally share them or receive threatening or disturbing content, stop and tell a trusted adult.
+```
+
 ## Learning goals
 Recognize information that should not be shared, explain how bias can appear, and identify unsafe AI requests.
 

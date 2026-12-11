@@ -24,11 +24,16 @@
 # Unit 4: Accessible AI in Practice
 - [8. Working with Images, Documents, and Digital Content](09-ai-literacy-foundations.md)
 - [9. Screen Readers, Keyboard Access, and Independent Use](10-misconceptions-and-failure-analysis.md)
+- [AI as an Accessibility Tool: Vision, Screen Readers, and Agents](15-ai-as-an-accessibility-tool.md)
 - [Assistive Technology Labs: JAWS, NVDA, VoiceOver, and Braille](assistive-technology-labs.md)
 
 # Unit 5: Demonstrate What You Know
 - [10. Responsible AI Use Capstone](11-critical-evaluation-lab.md)
 - [Knowledge Check and Reflection](12-independent-performance-capstone.md)
+
+# Unit 6: Advanced Judgment and Personal Safety
+- [11. What AI Is Good At—and What It Is Bad At](13-ai-strengths-and-limits.md)
+- [12. AI, Emotional Dependence, and Mental Health](14-ai-relationships-and-mental-health.md)
 
 # Teacher Resources
 - [Teacher Implementation Guide: AI Assistance, Accessibility, and Fair Assessment](teacher-implementation-guide.md)

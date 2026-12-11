@@ -170,7 +170,22 @@ Before instruction:
 - Revise instructions where students misunderstood permitted support.
 - Document unresolved accessibility barriers and escalate them through appropriate school channels.
 
-## 12. Teacher reflection
+## 12. Mental-health and AI-companion safeguards
+
+The student curriculum includes a lesson on parasocial attachment, emotional dependence, and mental-health risks. Teach this content as digital safety and help-seeking education—not as a request for students to disclose personal experiences.
+
+- State clearly that general-purpose AI chatbots are not therapists, counselors, crisis workers, or emergency services.
+- Do not assign students to use an AI companion, role-play therapy with a chatbot, or share personal mental-health histories with an AI tool.
+- Do not ask students to identify whether they or classmates are dependent on AI. Discuss fictional scenarios and observable risk patterns instead.
+- Explain that simulated empathy is not a reciprocal human relationship and that a chatbot cannot provide clinical assessment, diagnosis, treatment, confidentiality, or crisis response.
+- If a student voluntarily raises a personal concern, listen without judgment, follow school safeguarding and counseling procedures, and connect the student with an appropriate trusted adult and licensed mental-health professional.
+- Do not promise confidentiality beyond school policy and applicable safeguarding requirements. Do not investigate a student's mental health through a chatbot.
+- If a student may be in immediate danger, follow the school's emergency response procedures and contact emergency or crisis services. Do not ask the student to wait for an AI response.
+- If a student reports emotional dependence on an AI, help them create a supportive plan to reconnect with people and reduce use; do not shame or punish them for disclosing the concern.
+
+The student lesson references current public guidance from the American Psychological Association and American Academy of Pediatrics. Educators should review those resources and follow current district safeguarding procedures.
+
+## 13. AI vision features and agent accessibility safeguards\n\nThe student lesson discusses JAWS PictureSmart AI, third-party NVDA vision add-ons, and AI agents such as Muse and Dots. Use the following safeguards when discussing or demonstrating these tools:\n\n- Treat AI image descriptions as an additional access aid, not a replacement for accessible source content, screen-reader semantics, or human verification.\n- Provide the original chart data, image context, labels, and text alternatives when those details are part of the learning objective.\n- Do not require students to install an NVDA add-on, obtain an API key, connect an external AI provider, or share images with a third party. Add-on installation and configuration should be handled only through approved school procedures and with a trusted technology professional.\n- Explain that third-party add-ons may have broad access to information and may not be vetted by the screen-reader developer.\n- When demonstrating an AI agent, test the full workflow, including sign-in, verification, approvals, errors, and the user's ability to take control. A successful automated task does not prove the handoff is accessible.\n- If students use AI for coding or agent workflows, require preservation of semantic structure, labels, alt text, keyboard operation, focus order, and screen-reader announcements. Include checks after each major change.\n- Encourage reusable accessibility instructions or skills where a platform supports them, but explain that instructions can be forgotten or overridden. They do not replace testing.\n- Do not give agents authority to publish, purchase, send, delete, or change accounts without explicit approval at the point of action.\n- Never use real student records, disability documentation, private images, or personal credentials in classroom demonstrations.\n\n## 14. Teacher reflection
 
 1. What skill was each assessment intended to measure?
 2. Could a student using speech, braille, OCR, or dictation demonstrate that skill on equal terms?

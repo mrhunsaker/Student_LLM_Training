@@ -1,5 +1,9 @@
 # Lesson 3: AI as a Learning and Accessibility Tool
 
+```admonish important title="Use AI to build your skills, not replace them"
+Ask for explanations, practice, feedback, brainstorming, or accessible starting points. Do not ask it to do the thinking or assessed work that you are expected to demonstrate yourself.
+```
+
 ## Learning goals
 Identify appropriate ways AI may support learning and access while recognizing that AI is not a replacement for instruction, assistive technology, or human support.
 

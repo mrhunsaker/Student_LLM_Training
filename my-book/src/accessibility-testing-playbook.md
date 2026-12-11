@@ -35,6 +35,9 @@ Review the Markdown and generated HTML for:
 - Clear labels and instructions for forms and interactive controls.
 - Plain language, defined technical terms, and explanations for abbreviations.
 - No reliance on emoji, special characters, or ASCII art to convey essential meaning.
+- Admonition callouts (note, important, warning, danger) have meaningful text headings and readable content; the information remains understandable when read linearly by a screen reader or braille display.
+- Admonition meaning is conveyed by its heading and wording, not by color or icon alone.
+- The generated admonition stylesheet is included in the rendered site and does not introduce clipping, contrast, focus, or reflow problems.
 - No unexplained screen-reader keystrokes that may vary by version or configuration.
 
 Prefer short paragraphs, descriptive headings, and lists. Avoid wide tables and long unbroken URLs in student-facing material.

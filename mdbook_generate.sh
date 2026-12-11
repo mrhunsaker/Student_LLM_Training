@@ -13,6 +13,11 @@ if ! command -v mdbook &> /dev/null; then
     echo "  - Or download from https://github.com/rust-lang/mdBook/releases"
     exit 1
 fi
+if ! command -v mdbook-admonish &> /dev/null; then
+    echo "Error: mdbook-admonish is not installed."
+    echo "Install it with: cargo install mdbook-admonish --vers \"1.5.0\" --locked"
+    exit 1
+fi
 if [ ! -f "$BOOKDIR/book.toml" ]; then
     echo "Error: book.toml not found at $BOOKDIR/book.toml"
     exit 1
@@ -23,6 +28,7 @@ echo "Building mdbook..."
 echo "  Source: $BOOKDIR/src/"
 echo "  Output: $BUILDOUTPUT"
 echo ""
+mdbook-admonish install "$BOOKDIR"
 cd "$BOOKDIR"
 RUST_BACKTRACE=full mdbook build --dest-dir "$BUILDOUTPUT"
 

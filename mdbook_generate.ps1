@@ -12,6 +12,9 @@ if (-not (Get-Command mdbook -ErrorAction SilentlyContinue)) {
     Write-Host "  - Or download from https://github.com/rust-lang/mdBook/releases"
     exit 1
 }
+if (-not (Get-Command mdbook-admonish -ErrorAction SilentlyContinue)) {
+    throw 'mdbook-admonish is not installed. Run: cargo install mdbook-admonish --vers "1.5.0" --locked'
+}
 if (-not (Test-Path (Join-Path $BookDir 'book.toml'))) {
     throw "book.toml not found at $BookDir\book.toml"
 }
@@ -23,6 +26,8 @@ Write-Host 'Building mdBook...'
 Write-Host "  Source: $BookDir\src\"
 Write-Host "  Output: $BuildOutput"
 Write-Host ''
+& mdbook-admonish install $BookDir
+if ($LASTEXITCODE -ne 0) { throw 'mdbook-admonish asset installation failed.' }
 Push-Location $BookDir
 try {
     $env:RUST_BACKTRACE = 'full'

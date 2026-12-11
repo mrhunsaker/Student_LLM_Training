@@ -1,5 +1,9 @@
 # Discussion Questions: Middle School and High School
 
+```admonish note title="You do not have to disclose personal experiences"
+Discuss the fictional situations and ideas. You may pass on a question that feels too personal, and you should not be asked to reveal a disability, diagnosis, family situation, or private experience.
+```
+
 Use these questions after the related student lessons. Students may respond orally, in braille, in accessible digital text, through dictation, or in another agreed format. The learning target is the quality of reasoning, not the response medium.
 
 ## Grades 6–8: Build understanding and safe habits
@@ -53,6 +57,20 @@ A student asks AI to explain fractions, then completes the homework independentl
 
 ### Seminar or written synthesis
 Choose one question and support your position with a concrete example, a counterargument, and a practical safeguard. Explain how the answer changes, if at all, when the student uses assistive technology.
+
+
+### AI strengths, limits, and academic integrity
+1. Why might AI be a strong brainstorming partner for a project but a poor way to complete the homework that teaches the project skills?
+2. How can AI help a student debug code without taking over the programming task?
+3. What makes a review test generated from teacher-approved notes useful? What must the student still verify?
+4. Why is submitting AI-completed homework ethically different from using AI to generate extra practice?
+
+### AI as an accessibility tool\n1. How can an AI vision model help when a chart or image has no useful text alternative? What can it still get wrong?\n2. Why is an AI image-description feature not a replacement for a screen reader?\n3. What risks should a student consider before installing a third-party NVDA add-on?\n4. What did Taylor Arndt report as useful about Muse and Dots, and what barriers did she encounter?\n5. Why should an AI agent preserve accessible headings, labels, keyboard operation, and a usable human handoff throughout a task?\n6. What is the difference between telling an agent an accessibility preference once and saving it in a reusable skill or persistent instruction?\n\n### AI relationships and mental health
+1. Why can a chatbot feel caring even though it does not have human feelings or a mutual relationship?
+2. What might be warning signs that AI use is replacing sleep, school, hobbies, friendships, or family contact?
+3. Why should a student not use a chatbot as a therapist or crisis worker?
+4. What are two ways a student could tell a trusted adult that they are becoming dependent on a chatbot?
+5. Why is it important to involve a licensed professional when a student needs mental-health care?
 
 ## Facilitation guidance
 - Ask students to distinguish facts, assumptions, values, and policy rules.

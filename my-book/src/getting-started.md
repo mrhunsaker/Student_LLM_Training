@@ -1,5 +1,9 @@
 # Welcome: AI Literacy for Students
 
+```admonish important title="Start with the rules"
+Use only tools approved by your school and family. Do not create an account, upload a file, or enter personal information because an example in this book mentions a tool. You can complete the course using the fictional examples provided.
+```
+
 This course is for students in grades 6–12, including students who are blind or have low vision. It explains what artificial intelligence (AI) can do, how to use it as a learning and accessibility tool, and how to recognize when its use is unsafe, unfair, dishonest, or not helpful.
 
 You do not need to see pictures, diagrams, colors, or animations to complete this course. All essential instructions and information are provided in text. Activities can be completed with a keyboard and screen reader, magnification, braille display, or another access method.
@@ -13,6 +17,11 @@ You do not need to see pictures, diagrams, colors, or animations to complete thi
 - Explain when AI assistance is allowed and when it becomes academic dishonesty.
 - Disclose AI assistance honestly and identify your own contribution.
 - Use accessible, keyboard-operable workflows and report barriers.
+- Match AI to appropriate tasks, including project design, coding practice, and source-based review quizzes.
+- Recognize when AI use replaces the learning or independent work an assignment is meant to assess.
+- Understand the risks of treating an AI chatbot as a friend, companion, therapist, or crisis service.
+- Recognize warning signs of emotional dependence and identify people and services that can help.\n- Explain how AI vision and agents can extend access, and why accessible screen-reader workflows and human control must remain in place.
+
 
 ## How the course works
 Read the lessons in order. Each lesson includes key ideas, examples, and activities. You can work independently, with a teacher, or with a trusted support person. You may use a screen reader, braille display, keyboard, speech input, magnification, or other approved access technology.

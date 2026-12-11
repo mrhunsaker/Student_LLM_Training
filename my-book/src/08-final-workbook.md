@@ -1,5 +1,9 @@
 # Lesson 7: Academic Integrity: Your Work, Your Responsibility
 
+```admonish warning title="When in doubt, ask before using AI"
+Assignment rules control what help is allowed. Submitting AI-generated answers as your own can misrepresent your learning. Using a screen reader, braille display, magnifier, OCR, or dictation for access is not the same as having AI do the assessed thinking.
+```
+
 ## Learning goals
 Explain the difference between learning support and misrepresenting AI-generated work as your own. Practice honest disclosure.
 

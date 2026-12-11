@@ -1,5 +1,9 @@
 # Lesson 8: Working with Images, Documents, and Digital Content
 
+```admonish warning title="AI descriptions can be wrong"
+Do not rely on an AI-generated image or document description for exact data, safety decisions, or identifying a person. Request accessible source information and verify important details.
+```
+
 ## Learning goals
 Understand what AI-based image and document tools may provide, recognize their limits, and request accessible alternatives.
 
