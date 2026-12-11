@@ -1,5 +1,9 @@
 # Discussion Questions: Middle School and High School
 
+```admonish note title="You do not have to disclose personal experiences"
+Discuss the fictional situations and ideas. You may pass on a question that feels too personal, and you should not be asked to reveal a disability, diagnosis, family situation, or private experience.
+```
+
 Use these questions after the related student lessons. Students may respond orally, in braille, in accessible digital text, through dictation, or in another agreed format. The learning target is the quality of reasoning, not the response medium.
 
 ## Grades 6–8: Build understanding and safe habits
