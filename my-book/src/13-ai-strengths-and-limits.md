@@ -93,6 +93,42 @@ This approach is useful because it makes you retrieve information and practice e
 
 For blind and low-vision students, check whether the notebook interface, source citations, generated quizzes, and answer feedback work with your screen reader, keyboard, magnification, and braille display. Ask for linear text rather than a visual-only chart or card layout. If the tool is inaccessible, use the accessible learning alternative in this book.
 
+## The hidden cost: a fast draft is not a finished product
+
+An LLM can produce a first draft, outline, block of code, or project plan very quickly. That speed can be misleading. A useful final product may require substantial human work:
+
+- Checking facts, calculations, quotations, and sources.
+- Finding and correcting invented details or confident mistakes.
+- Reorganizing ideas so the result has a clear purpose and logical structure.
+- Rewriting generic, repetitive, awkward, or inaccurate language.
+- Testing code, links, formulas, instructions, and other outputs.
+- Checking accessibility, formatting, and whether the result meets the actual assignment requirements.
+- Removing material that sounds plausible but does not belong.
+
+This review and editing can take a lot of time. Sometimes it takes longer to repair an AI-generated result than it would have taken to do the task yourself. The more specific, personal, technical, or high-stakes the task is, the more careful review it may need.
+
+Before asking AI to do a task, compare the whole workflow—not just the time it takes to generate the first answer. Include prompting, waiting, checking, editing, correcting, and testing. If you already understand the task, doing it directly may be faster and produce a better result.
+
+## The point of schoolwork is usually learning
+
+A school assignment is not only a request to produce a worksheet, essay, slide deck, answer, or finished project. It is usually designed to help you practice a skill, build knowledge, learn how to solve a problem, and show what you understand. The finished product is evidence of that learning; it is not always the main goal.
+
+If AI performs the thinking or practice that the assignment was designed to teach, you may get a polished-looking product while missing the learning. You can also end up with work you cannot explain, defend, revise, or reproduce independently.
+
+Use AI in ways that keep you doing the learning:
+- Ask for a hint before asking for a solution.
+- Ask it to explain a concept, then explain it back in your own words.
+- Ask for practice questions and answer them yourself.
+- Ask for feedback on a draft you created, if your teacher allows it.
+- Keep responsibility for decisions, evidence, revisions, and the final explanation.
+- Be able to describe exactly what AI contributed.
+
+A useful question is: **"If I submit this, what skill will I have practiced and what will I actually know how to do afterward?"**
+
+```admonish important title="Optimize for learning, not just a finished-looking answer"
+The goal is not to avoid every tool that saves time. The goal is to use tools without skipping the thinking and practice the assignment is meant to develop. A quick AI-generated product is not a good trade if it costs you the learning.
+```
+
 ## Poor use: having AI complete homework
 
 Homework is usually assigned so you can practice, remember, apply, or demonstrate a skill. If AI does the work and you submit the output as your own, the teacher cannot tell what you understand. You also lose the practice that helps you learn.
@@ -122,6 +158,7 @@ Before using AI, ask:
 4. **Can I explain and verify the result?** If not, do not present it as your own understanding.
 5. **Can I use the tool safely and accessibly?** Do not share sensitive information or accept an inaccessible workflow as your only option.
 6. **Will I disclose assistance honestly?** Describe what the tool actually did.
+7. **Will AI actually save time after review and editing?** Compare the whole process with doing the task yourself.
 
 ## Activity: classify the task
 
@@ -135,6 +172,7 @@ For each situation, label AI use as **strong fit**, **use with limits**, **poor 
 6. You ask AI to explain a difficult term in a reading that you are accessing with a screen reader.
 7. You ask AI to decide whether you should stop taking a prescribed medication.
 8. You ask AI to rewrite an entire essay when the teacher has not explained whether rewriting tools are allowed.
+9. AI produces a report quickly, but you spend hours checking and rewriting it. What would you compare before deciding whether AI saved time?
 
 ## Reflection
 
@@ -142,4 +180,6 @@ For each situation, label AI use as **strong fit**, **use with limits**, **poor 
 - How can AI support learning to code without doing the assignment?
 - Why can a source-grounded review quiz be useful, and why must you still check it?
 - Why is submitting AI-completed homework ethically different from asking for a hint?
+- How can editing an AI output take longer than completing the task yourself?
+- Why is learning often more important than producing a polished assignment?
 - What will you do when the assignment rules are unclear?
