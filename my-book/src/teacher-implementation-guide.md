@@ -170,7 +170,22 @@ Before instruction:
 - Revise instructions where students misunderstood permitted support.
 - Document unresolved accessibility barriers and escalate them through appropriate school channels.
 
-## 12. Teacher reflection
+## 12. Mental-health and AI-companion safeguards
+
+The student curriculum includes a lesson on parasocial attachment, emotional dependence, and mental-health risks. Teach this content as digital safety and help-seeking education—not as a request for students to disclose personal experiences.
+
+- State clearly that general-purpose AI chatbots are not therapists, counselors, crisis workers, or emergency services.
+- Do not assign students to use an AI companion, role-play therapy with a chatbot, or share personal mental-health histories with an AI tool.
+- Do not ask students to identify whether they or classmates are dependent on AI. Discuss fictional scenarios and observable risk patterns instead.
+- Explain that simulated empathy is not a reciprocal human relationship and that a chatbot cannot provide clinical assessment, diagnosis, treatment, confidentiality, or crisis response.
+- If a student voluntarily raises a personal concern, listen without judgment, follow school safeguarding and counseling procedures, and connect the student with an appropriate trusted adult and licensed mental-health professional.
+- Do not promise confidentiality beyond school policy and applicable safeguarding requirements. Do not investigate a student's mental health through a chatbot.
+- If a student may be in immediate danger, follow the school's emergency response procedures and contact emergency or crisis services. Do not ask the student to wait for an AI response.
+- If a student reports emotional dependence on an AI, help them create a supportive plan to reconnect with people and reduce use; do not shame or punish them for disclosing the concern.
+
+The student lesson references current public guidance from the American Psychological Association and American Academy of Pediatrics. Educators should review those resources and follow current district safeguarding procedures.
+
+## 13. Teacher reflection
 
 1. What skill was each assessment intended to measure?
 2. Could a student using speech, braille, OCR, or dictation demonstrate that skill on equal terms?
