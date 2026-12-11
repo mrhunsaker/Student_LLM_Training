@@ -18,6 +18,15 @@ Answer in your own words. Your teacher may use these questions for discussion, w
 9. Name three things you would test when checking whether an AI website is accessible.
 10. What should you do if an AI tool produces harmful content or asks for private information?
 
+
+11. Give one example of a project task where AI can be useful and one example of homework use that would misrepresent your learning.
+12. How can an AI tool help you learn to code without doing the assignment for you?
+13. Why should a student verify a review quiz generated from class notes?
+14. Why is an AI chatbot not a therapist or a real friend?
+15. Name two warning signs that AI use may be replacing human relationships or affecting daily life.
+16. What should you do if you feel emotionally dependent on an AI chatbot?
+17. Who can provide licensed mental-health care, and what should you do if you or someone else is in immediate danger?
+
 ## Suggested answer points
 1. A system that generates content based on a prompt and learned patterns.
 2. Fluent language is not proof or verification.
