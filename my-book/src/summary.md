@@ -22,3 +22,12 @@ The course contains ten lessons. A teacher may use one lesson per class period o
 
 ## Essential message
 AI may help you think, practice, explore, and access information. It must not replace your learning, your judgment, or your responsibility. You are the author of work you submit only when the ideas and work are genuinely yours and any permitted assistance is disclosed according to assignment rules.
+
+## New lessons: choosing appropriate AI use and staying safe
+
+The course now includes two additional student lessons:
+
+- **What AI Is Good At—and What It Is Bad At:** distinguishes project-building, coding practice, and source-grounded review quizzes from outsourcing homework, tests, or assessed thinking.
+- **AI, Emotional Dependence, and Mental Health:** explains parasocial attachment, over-reliance, privacy and safety risks, warning signs, and how to reach trusted adults, licensed professionals, and crisis support.
+
+Students should understand that AI is a tool for bounded learning tasks—not a substitute for academic effort, human relationships, or clinical care.
