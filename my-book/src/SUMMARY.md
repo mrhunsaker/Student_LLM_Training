@@ -17,14 +17,20 @@
 # Unit 3: Ethics, Safety, and Academic Integrity
 - [6. Privacy, Bias, Fairness, and Safety](06-copilot-email.md)
 - [7. Academic Integrity: Your Work, Your Responsibility](08-final-workbook.md)
+- [Scenario Lab: Misuse, Deception, and Academic Integrity](scenario-lab.md)
+- [Discussion Questions: Middle School and High School](discussion-questions.md)
 
 # Unit 4: Accessible AI in Practice
 - [8. Working with Images, Documents, and Digital Content](09-ai-literacy-foundations.md)
 - [9. Screen Readers, Keyboard Access, and Independent Use](10-misconceptions-and-failure-analysis.md)
+- [Assistive Technology Labs: JAWS, NVDA, VoiceOver, and Braille](assistive-technology-labs.md)
 
 # Unit 5: Demonstrate What You Know
 - [10. Responsible AI Use Capstone](11-critical-evaluation-lab.md)
 - [Knowledge Check and Reflection](12-independent-performance-capstone.md)
+
+# Teacher Resources
+- [Teacher Implementation Guide: AI Assistance, Accessibility, and Fair Assessment](teacher-implementation-guide.md)
 
 # Reference
 - [Student AI Use Agreement](responsible-use-and-implementation.md)
