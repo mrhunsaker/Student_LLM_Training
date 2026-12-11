@@ -9,7 +9,7 @@ default-theme = "rust"
 preferred-dark-theme = "navy"
 git-repository-url = "https://github.com/mrhunsaker/Student_LLM_Training"
 git-repository-icon = "fab-github"
-additional-css = ["custom.css", "./mdbook-admonish.css"]
+additional-css = ["custom.css"]
 edit-url-template = "https://github.com/mrhunsaker/Student_LLM_Training/edit/main/my-book/{path}"
 smart-punctuation = true
 sidebar-header-nav = true
@@ -35,6 +35,3 @@ heading-split-level = 3
 enable = true
 level = 1
 
-[preprocessor.admonish]
-command = "mdbook-admonish"
-on_failure = "bail"
