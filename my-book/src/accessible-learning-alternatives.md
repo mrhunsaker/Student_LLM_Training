@@ -19,7 +19,7 @@ You should be able to work toward the same learning objective through an accessi
 5. **Report the barrier.** Explain the page, control, steps, expected result, actual result, and impact. Include your technology and version when known.
 6. **Ask for an equivalent path.** Request the same source information, instructions, and learning objective in a format you can use independently.
 
-## Examples of equivalent routes
+## AI-generated descriptions are an additional route, not a guarantee\n\nAn approved AI vision feature may help describe an image, screenshot, or chart when a useful text alternative is missing. Treat the description as a starting point. It can omit labels, misread values, or invent details. Ask for the original chart data, a structured text alternative, or teacher-provided accessible source information when accuracy matters. Do not let an AI description replace the responsibility to provide accessible learning materials. See [AI as an Accessibility Tool](15-ai-as-an-accessibility-tool.md).\n\n## Examples of equivalent routes
 
 | Barrier | Possible equivalent route |
 |---|---|
