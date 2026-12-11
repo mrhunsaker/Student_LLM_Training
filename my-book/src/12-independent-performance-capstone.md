@@ -1,5 +1,9 @@
 # Knowledge Check and Reflection
 
+```admonish important title="You can ask a person for help"
+If an AI response is confusing, unsafe, inaccessible, or emotionally upsetting, pause. Ask a trusted adult, teacher, counselor, or other appropriate person rather than relying on the chatbot to resolve it.
+```
+
 Answer in your own words. Your teacher may use these questions for discussion, writing, or an oral response.
 
 ## Knowledge check
