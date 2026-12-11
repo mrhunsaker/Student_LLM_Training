@@ -65,7 +65,7 @@ Choose one question and support your position with a concrete example, a counter
 3. What makes a review test generated from teacher-approved notes useful? What must the student still verify?
 4. Why is submitting AI-completed homework ethically different from using AI to generate extra practice?
 
-### AI relationships and mental health
+### AI as an accessibility tool\n1. How can an AI vision model help when a chart or image has no useful text alternative? What can it still get wrong?\n2. Why is an AI image-description feature not a replacement for a screen reader?\n3. What risks should a student consider before installing a third-party NVDA add-on?\n4. What did Taylor Arndt report as useful about Muse and Dots, and what barriers did she encounter?\n5. Why should an AI agent preserve accessible headings, labels, keyboard operation, and a usable human handoff throughout a task?\n6. What is the difference between telling an agent an accessibility preference once and saving it in a reusable skill or persistent instruction?\n\n### AI relationships and mental health
 1. Why can a chatbot feel caring even though it does not have human feelings or a mutual relationship?
 2. What might be warning signs that AI use is replacing sleep, school, hobbies, friendships, or family contact?
 3. Why should a student not use a chatbot as a therapist or crisis worker?
