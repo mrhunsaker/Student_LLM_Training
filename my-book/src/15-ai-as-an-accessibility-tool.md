@@ -11,10 +11,9 @@ By the end of this lesson, you should be able to:
 - Give an AI agent durable accessibility instructions and check that it follows them throughout a task.
 - Recognize when an AI description or action must be independently verified.
 
-```admonish important title="AI can extend access—it does not replace your access technology"
-A screen reader, braille display, magnifier, keyboard access, and accessible software remain essential. AI can add descriptions, explanations, and task assistance when ordinary interface information is missing. It is an extra layer—not a complete accessibility solution and not a reason for a website or app to remain inaccessible.
-```
-
+> [!IMPORTANT]
+> **AI can extend access—it does not replace your access technology**
+> A screen reader, braille display, magnifier, keyboard access, and accessible software remain essential. AI can add descriptions, explanations, and task assistance when ordinary interface information is missing. It is an extra layer—not a complete accessibility solution and not a reason for a website or app to remain inaccessible.
 ## 1. Why AI can be a powerful accessibility tool
 
 Many digital barriers occur because important information is visual, poorly labeled, hidden in a complex interface, or presented in a format that is difficult to navigate with a person's usual access technology.
@@ -67,10 +66,9 @@ This can be useful when:
 
 The add-on is not the same thing as NVDA itself. It is developed by third parties and may connect to external AI services or use local models, depending on its configuration.
 
-```admonish warning title="An NVDA add-on is software with its own risks"
-NV Access states that add-ons are developed by community members or external organizations, are not vetted by NV Access, and may have broad access to information. Only install an add-on with guidance from a trusted technology professional or responsible adult. Check who publishes it, what permissions and data it can access, what service receives images or prompts, whether costs or API keys are involved, and whether it supports your NVDA version. Never send private school records, personal images, or sensitive information to a vision model just to test it.
-```
-
+> [!WARNING]
+> **An NVDA add-on is software with its own risks**
+> NV Access states that add-ons are developed by community members or external organizations, are not vetted by NV Access, and may have broad access to information. Only install an add-on with guidance from a trusted technology professional or responsible adult. Check who publishes it, what permissions and data it can access, what service receives images or prompts, whether costs or API keys are involved, and whether it supports your NVDA version. Never send private school records, personal images, or sensitive information to a vision model just to test it.
 Before installing or relying on an add-on, review the current [NVDA Add-on Store entry for AI Content Describer](https://addonstore.nvaccess.org/?addonId=AIContentDescriber). The catalog, version, supported NVDA releases, and available model providers may change. Do not assume that an add-on listed in the catalog is officially developed or endorsed by NV Access.
 
 ## 4. What AI vision descriptions can get wrong
@@ -87,10 +85,9 @@ Common failure modes include:
 - **Context errors:** misunderstanding what a screen element does or what a person is trying to accomplish.
 - **Uncertainty hidden by confident wording:** presenting a guess as though it were a fact.
 
-```admonish danger title="Do not use AI image descriptions as the only source for high-stakes information"
-Verify medication labels, food allergens, emergency instructions, financial details, legal documents, safety warnings, identity, and other consequential information through a reliable accessible source or a trusted person. AI descriptions can help you ask better questions, but they are not proof.
-```
-
+> [!CAUTION]
+> **Do not use AI image descriptions as the only source for high-stakes information**
+> Verify medication labels, food allergens, emergency instructions, financial details, legal documents, safety warnings, identity, and other consequential information through a reliable accessible source or a trusted person. AI descriptions can help you ask better questions, but they are not proof.
 For a school diagram or chart, ask for the underlying labels and data in an accessible format. If exact values matter, use the original source or ask the teacher for the source data. A description such as "the line rises" is not an adequate substitute for actual values when the assignment requires analysis.
 
 ## 5. AI agents as accessibility tools: Taylor Arndt's experiences
@@ -129,10 +126,9 @@ Read Taylor's article:
 - [I've Changed My Opinion on Dots](https://taylorarndt.substack.com/p/ive-changed-my-opinion-on-dots)
 - [Accessible Browser Handoff for AI Agents and Screen Readers](https://www.linkedin.com/posts/taylor-arndt-3ab16a142_accessibility-aiagents-screenreaders-activity-7510720628203823104-OAce)
 
-```admonish important title="Keep the human in control"
-An agent should not publish, purchase, send, delete, share, or change important information unless the user has clearly authorized that action. It must make approval requests accessible. If you cannot understand or approve the next step independently, pause and ask for an accessible handoff.
-```
-
+> [!IMPORTANT]
+> **Keep the human in control**
+> An agent should not publish, purchase, send, delete, share, or change important information unless the user has clearly authorized that action. It must make approval requests accessible. If you cannot understand or approve the next step independently, pause and ask for an accessible handoff.
 ## 6. The continuity problem: when an AI forgets accessibility
 
 A common problem with multi-step AI work is that the model may follow an accessibility instruction in one response and then fail to follow it later. It may start with headings and plain language, then return to a dense unstructured response. It may initially preserve labels and keyboard operation in a project, then generate a later change that removes them. It may build a workflow around a screen reader and then switch to a visual-only browser or image-based handoff.
@@ -151,10 +147,9 @@ Examples of accessibility requirements that may be lost:
 - Ask before sending, publishing, purchasing, deleting, or changing anything.
 - Provide a screen-reader-accessible way for the user to take over when an agent needs human input.
 
-```admonish warning title="A single successful step does not prove the whole task is accessible"
-Check accessibility throughout a multi-step task—not just at the beginning or at the final result. A later agent action can undo an earlier accessible design or switch to an inaccessible interaction.
-```
-
+> [!WARNING]
+> **A single successful step does not prove the whole task is accessible**
+> Check accessibility throughout a multi-step task—not just at the beginning or at the final result. A later agent action can undo an earlier accessible design or switch to an inaccessible interaction.
 ## 7. Make accessibility requirements persistent
 
 If an AI tool supports reusable instructions, a custom skill, a project instruction file, or an agent configuration, put the accessibility requirements there. The exact feature name differs across products. A reusable skill or instruction file is useful because it gives the agent a durable checklist to consult throughout the task.
@@ -202,10 +197,9 @@ For example:
 - A document should use real headings and reading order, not depend on AI to reconstruct its structure after the fact.
 - An agent should provide an accessible human handoff, not assume that a person can interpret a visual browser image.
 
-```admonish important title="Accessibility is a product requirement, not a prompt preference"
-AI can help a person work around a barrier, but the responsibility to build accessible software remains with the people and organizations that create it. Do not accept an AI workaround as proof that the original service is accessible.
-```
-
+> [!IMPORTANT]
+> **Accessibility is a product requirement, not a prompt preference**
+> AI can help a person work around a barrier, but the responsibility to build accessible software remains with the people and organizations that create it. Do not accept an AI workaround as proof that the original service is accessible.
 ## 9. Student activity: test an AI accessibility workflow
 
 Use only a school-approved tool, a fictional example, and an adult-approved setup. Do not install add-ons, connect accounts, upload private images, or grant an AI agent computer access without teacher or guardian approval.
