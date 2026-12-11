@@ -1,9 +1,8 @@
 # Lesson 1: What Is Artificial Intelligence?
 
-```admonish important title="Remember what AI is not"
-A chatbot is not a person, a source of authority, or proof that a statement is true. You remain responsible for checking its output and deciding what to do.
-```
-
+> [!IMPORTANT]
+> **Remember what AI is not**
+> A chatbot is not a person, a source of authority, or proof that a statement is true. You remain responsible for checking its output and deciding what to do.
 ## Learning goals
 Explain AI in everyday language, name examples, and distinguish a useful output from proof that it is correct.
 
