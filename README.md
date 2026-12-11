@@ -21,20 +21,18 @@ The mdBook source is in [my-book/src](my-book/src/). The table of contents is [S
 Thirteen lessons move from AI foundations to practical use, prompting, verification, privacy and bias, academic integrity, image and document access, screen-reader navigation, AI-enabled accessibility, a responsible-use capstone, appropriate task selection, and mental-health safety. The course includes a knowledge check, practice activities, a student AI use agreement, and accessibility testing resources.
 
 
-The curriculum includes dedicated lessons on AI-enabled accessibility (JAWS PictureSmart AI, NVDA vision add-ons, AI agents, and persistent accessibility instructions), appropriate student task selection (project building, coding practice, source-grounded review quizzes, and academic integrity), and parasocial attachment, emotional dependence, mental-health risks, and human help-seeking. Student-facing admonitions use the mdbook-admonish preprocessor; see the build instructions below.
+The curriculum includes dedicated lessons on AI-enabled accessibility (JAWS PictureSmart AI, NVDA vision add-ons, AI agents, and persistent accessibility instructions), appropriate student task selection (project building, coding practice, source-grounded review quizzes, and academic integrity), and parasocial attachment, emotional dependence, mental-health risks, and human help-seeking. Student-facing callouts use plain Markdown blockquote alerts (`> [!NOTE]`, `> [!WARNING]`, and related markers), with no additional mdBook preprocessor.
 
 ## Build and preview
-Install [mdBook](https://rust-lang.github.io/mdBook/) and the [mdbook-admonish](https://tommilligan.github.io/mdbook-admonish/) preprocessor. From the repository root, run:
+Install [mdBook](https://rust-lang.github.io/mdBook/). No admonition plugin or preprocessor is required. From the repository root, run:
 
 ```sh
-cargo install mdbook-admonish --vers "1.5.0" --locked
-mdbook-admonish install my-book
 cd my-book
 mdbook build
 mdbook serve
 ```
 
-The admonition preprocessor and its stylesheet are required to render the student-facing note, warning, and danger callouts correctly. Re-run `mdbook-admonish install my-book` when upgrading the preprocessor so its stylesheet assets stay current.
+Student-facing callouts use Markdown blockquotes with alert markers, such as `> [!NOTE]` and `> [!WARNING]`.
 
 Check the repository's Actions and Pages settings for deployment status.
 
