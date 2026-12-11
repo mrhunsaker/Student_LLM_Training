@@ -15,10 +15,10 @@ Students completing this course will demonstrate five areas:
 2. **Effective use:** Ask focused questions, provide relevant non-sensitive context, and refine prompts.
 3. **Critical evaluation:** Verify important claims, identify uncertainty, and reject unsupported output.
 4. **Ethical judgment:** Protect privacy, recognize bias and misuse, and follow academic-integrity expectations.
-5. **Accessible participation:** Navigate AI tools with keyboard and assistive technology, identify inaccessible features, and request equivalent access.
+5. **Accessible participation:** Navigate AI tools with keyboard and assistive technology, identify inaccessible features, and request equivalent access.\n6. **Sound judgment and personal safety:** Match AI to suitable tasks, recognize when it replaces learning, and seek human support rather than relying on AI for emotional or clinical care.
 
 ## Suggested pacing
-The course contains ten lessons. A teacher may use one lesson per class period or divide activities across shorter sessions. The sequence is designed for grades 6–12; teachers should adjust discussion depth and writing expectations, not remove accessibility or integrity expectations.
+The course contains twelve lessons. A teacher may use one lesson per class period or divide activities across shorter sessions. The sequence is designed for grades 6–12; teachers should adjust discussion depth and writing expectations, not remove accessibility or integrity expectations.
 
 ## Essential message
 AI may help you think, practice, explore, and access information. It must not replace your learning, your judgment, or your responsibility. You are the author of work you submit only when the ideas and work are genuinely yours and any permitted assistance is disclosed according to assignment rules.
