@@ -1,27 +1,24 @@
 [book]
-title = "Special Education Professional Learning: Practical LLM Use"
-authors = ["Michael Ryan Hunsaker, M.Ed., Ph.D."]
+title = "Student AI Literacy and Accessibility"
+authors = ["Student AI Literacy Curriculum"]
 language = "en"
 src = "src"
 
 [output.html]
 default-theme = "rust"
 preferred-dark-theme = "navy"
-git-repository-url = "https://github.com/mrhunsaker/Teacher_LLM_Training"
+git-repository-url = "https://github.com/mrhunsaker/Student_LLM_Training"
 git-repository-icon = "fab-github"
 additional-css = ["custom.css"]
-edit-url-template = "https://github.com/mrhunsaker/Teacher_LLM_Training/edit/main/my-book/{path}"
-admonitions = true
-mathjax-support = true
-sidebar-header-nav = true
+edit-url-template = "https://github.com/mrhunsaker/Student_LLM_Training/edit/main/my-book/{path}"
 smart-punctuation = true
-site-url = "/Teacher_LLM_Training/"
+sidebar-header-nav = true
+site-url = "/Student_LLM_Training/"
 
 [build]
 build-dir = "docs"
 create-missing = false
 use-default-preprocessors = true
-
 
 [output.html.search]
 enable = true
@@ -37,28 +34,3 @@ heading-split-level = 3
 [output.html.fold]
 enable = true
 level = 1
-
-[output.pandoc]
-number-internal-headings = false 
-list-internal-headings = false 
-
-[output.pandoc.code]
-show-hidden-lines = true
-
-[output.pandoc.profile.pdf]
-output-file = "TeacherLLMTraining.pdf"
-to = "latex"
-pdf-engine = "xelatex"
-file-scope = true 
-number-sections = true 
-standalone = true 
-table-of-contents = true 
-list-tables = true 
-include-in-header = "src/pdf-style.tex"
-
-[output.pandoc.markdown.extensions]
-math = true
-superscript = true
-subscript = true
-
-[output.markdown]
