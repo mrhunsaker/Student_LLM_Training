@@ -20,6 +20,9 @@ The mdBook source is in [my-book/src](my-book/src/). The table of contents is [S
 ## Course structure
 Ten lessons move from AI foundations to practical use, prompting, verification, privacy and bias, academic integrity, image and document access, screen-reader navigation, and a responsible-use capstone. The course includes a knowledge check, practice activities, a student AI use agreement, and an accessibility review guide.
 
+
+The curriculum now includes dedicated lessons on appropriate student task selection (project building, coding practice, source-grounded review quizzes, and academic integrity) and on parasocial attachment, emotional dependence, mental-health risks, and human help-seeking. Student-facing admonitions use the mdbook-admonish preprocessor; see the build instructions below.
+
 ## Build and preview
 Install [mdBook](https://rust-lang.github.io/mdBook/) and run:
 
