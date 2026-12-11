@@ -1,5 +1,5 @@
 [book]
-title = "Special Education Professional Learning: Practical LLM Use"
+title = "Practical Student LLM Use"
 authors = ["Michael Ryan Hunsaker, M.Ed., Ph.D."]
 language = "en"
 src = "src"
@@ -7,7 +7,7 @@ src = "src"
 [output.html]
 default-theme = "rust"
 preferred-dark-theme = "navy"
-git-repository-url = "https://github.com/mrhunsaker/Teacher_LLM_Training"
+git-repository-url = "https://github.com/mrhunsaker/Student_LLM_Training"
 git-repository-icon = "fab-github"
 additional-css = ["custom.css"]
 edit-url-template = "https://github.com/mrhunsaker/Teacher_LLM_Training/edit/main/my-book/{path}"
@@ -15,7 +15,7 @@ admonitions = true
 mathjax-support = true
 sidebar-header-nav = true
 smart-punctuation = true
-site-url = "/Teacher_LLM_Training/"
+site-url = "/Student_LLM_Training/"
 
 [build]
 build-dir = "docs"
@@ -46,7 +46,7 @@ list-internal-headings = false
 show-hidden-lines = true
 
 [output.pandoc.profile.pdf]
-output-file = "TeacherLLMTraining.pdf"
+output-file = "StudentLLMTraining.pdf"
 to = "latex"
 pdf-engine = "xelatex"
 file-scope = true 
