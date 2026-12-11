@@ -17,6 +17,12 @@ Use this agreement with your teacher and follow your school's rules. It is a lea
 - Use assistive technology and request accessible materials when needed.
 - Report harmful content, privacy concerns, and accessibility barriers to a trusted adult.
 
+## I will
+- I will not use an AI chatbot as a therapist, counselor, crisis worker, or my primary source of emotional support.
+- I will talk with a trusted adult and qualified, licensed mental-health professional about mental-health concerns.
+- I will ask for help if I notice that AI use is replacing human relationships, sleep, school, hobbies, or other important activities.
+- I will not rely on a chatbot in an emergency.
+
 ## I will not
 - Share passwords, private records, or identifying information in an unapproved tool.
 - Use AI to bully, threaten, impersonate, or deceive someone.
