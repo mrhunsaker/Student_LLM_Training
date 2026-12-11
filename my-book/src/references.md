@@ -4,9 +4,17 @@
 
 **Accessibility:** Designing information, tools, and environments so people with different abilities can use them.
 
-**Academic integrity:** Being honest about your learning, sources, authorship, and assistance.\n\n**AI-writing detector:** A tool that estimates whether text appears human-written, AI-generated, or mixed. It can make false-positive and false-negative errors; a score is not proof of who wrote a text.
+**Academic integrity:** Being honest about your learning, sources, authorship, and assistance.
 
-**AI vision model:** An AI system that analyzes image content and generates a description or answers questions about what may be shown. Its output can be incomplete or incorrect.\n\n**AI agent:** An AI system that can use tools or connected services to carry out multi-step tasks, sometimes with actions that require user approval.\n\n**Persistent instruction or skill:** Reusable guidance saved in a project, agent, or tool configuration so an AI system can refer to it across multiple steps. It may still be forgotten or overridden and must be checked.\n\n**Artificial intelligence (AI):** Computer systems designed to perform tasks associated with language, pattern recognition, prediction, or content generation.
+**AI-writing detector:** A tool that estimates whether text appears human-written, AI-generated, or mixed. It can make false-positive and false-negative errors; a score is not proof of who wrote a text.
+
+**AI vision model:** An AI system that analyzes image content and generates a description or answers questions about what may be shown. Its output can be incomplete or incorrect.
+
+**AI agent:** An AI system that can use tools or connected services to carry out multi-step tasks, sometimes with actions that require user approval.
+
+**Persistent instruction or skill:** Reusable guidance saved in a project, agent, or tool configuration so an AI system can refer to it across multiple steps. It may still be forgotten or overridden and must be checked.
+
+**Artificial intelligence (AI):** Computer systems designed to perform tasks associated with language, pattern recognition, prediction, or content generation.
 
 **Assistive technology:** Tools such as screen readers, braille displays, magnifiers, OCR, and speech input that support access and participation.
 
