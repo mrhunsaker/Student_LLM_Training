@@ -1,9 +1,8 @@
 # Course Overview and Learning Goals
 
-```admonish note title="The course-wide rule"
-AI can support practice, access, and creative exploration. It does not replace your learning, judgment, relationships, or responsibility for submitted work.
-```
-
+> [!NOTE]
+> **The course-wide rule**
+> AI can support practice, access, and creative exploration. It does not replace your learning, judgment, relationships, or responsibility for submitted work.
 ## Why learn about AI?
 Artificial intelligence is already part of search, writing tools, translation, navigation, accessible technology, and many other systems. Learning how it works can help you make informed choices. AI can increase access and independence, but it can also produce false information, repeat unfair stereotypes, expose private information, and make it easier to misrepresent someone else's work as your own.
 
