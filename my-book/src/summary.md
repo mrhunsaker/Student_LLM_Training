@@ -10,7 +10,7 @@ Artificial intelligence is already part of search, writing tools, translation, n
 The goal is not to use AI for everything. The goal is to know when it helps, when it does not, and how to remain responsible for your choices.
 
 ## Course outcomes
-Students completing this course will demonstrate five areas:
+Students completing this course will demonstrate six areas:
 1. **AI literacy:** Describe generative AI, language models, training patterns, and common limitations.
 2. **Effective use:** Ask focused questions, provide relevant non-sensitive context, and refine prompts.
 3. **Critical evaluation:** Verify important claims, identify uncertainty, and reject unsupported output.
