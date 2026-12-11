@@ -1,5 +1,9 @@
 # Lesson 2: How Generative AI Works and Where It Fails
 
+```admonish warning title="Do not trust confidence as evidence"
+AI can invent facts, quotations, sources, and claims that it checked something. Verify important information independently before relying on it or submitting it.
+```
+
 ## Learning goals
 Explain how generative AI produces responses and identify common errors.
 
