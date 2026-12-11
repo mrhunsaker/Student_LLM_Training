@@ -18,10 +18,10 @@ The mdBook source is in [my-book/src](my-book/src/). The table of contents is [S
 - Accessibility testing of the rendered book, not just its source.
 
 ## Course structure
-Twelve lessons move from AI foundations to practical use, prompting, verification, privacy and bias, academic integrity, image and document access, screen-reader navigation, a responsible-use capstone, appropriate task selection, and mental-health safety. The course includes a knowledge check, practice activities, a student AI use agreement, and accessibility testing resources.
+Thirteen lessons move from AI foundations to practical use, prompting, verification, privacy and bias, academic integrity, image and document access, screen-reader navigation, AI-enabled accessibility, a responsible-use capstone, appropriate task selection, and mental-health safety. The course includes a knowledge check, practice activities, a student AI use agreement, and accessibility testing resources.
 
 
-The curriculum now includes dedicated lessons on appropriate student task selection (project building, coding practice, source-grounded review quizzes, and academic integrity) and on parasocial attachment, emotional dependence, mental-health risks, and human help-seeking. Student-facing admonitions use the mdbook-admonish preprocessor; see the build instructions below.
+The curriculum includes dedicated lessons on AI-enabled accessibility (JAWS PictureSmart AI, NVDA vision add-ons, AI agents, and persistent accessibility instructions), appropriate student task selection (project building, coding practice, source-grounded review quizzes, and academic integrity), and parasocial attachment, emotional dependence, mental-health risks, and human help-seeking. Student-facing admonitions use the mdbook-admonish preprocessor; see the build instructions below.
 
 ## Build and preview
 Install [mdBook](https://rust-lang.github.io/mdBook/) and the [mdbook-admonish](https://tommilligan.github.io/mdbook-admonish/) preprocessor. From the repository root, run:
