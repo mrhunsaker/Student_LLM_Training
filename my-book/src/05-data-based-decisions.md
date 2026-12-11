@@ -1,5 +1,9 @@
 # Lesson 5: Check the Answer: Accuracy, Evidence, and Hallucinations
 
+```admonish important title="A citation is not verified until you open it"
+Check that every source exists and actually supports the claim. Never cite an AI-generated source, quotation, or page number that you have not independently checked.
+```
+
 ## Learning goals
 Use a repeatable process to decide whether an AI response should be kept, corrected, rejected, or checked further.
 
